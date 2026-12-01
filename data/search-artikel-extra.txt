@@ -1,0 +1,9 @@
+# Artikel, die eine eigene Seite haben, aber noch nicht in /artikel stehen.
+# Eine Zeile pro Slug. Wird überflüssig, sobald die Liste sie wieder enthält.
+x-2116233127999737947
+x-2097396292666454132
+x-2082105029540872462
+x-2029575291656360088
+x-2028908014141407640
+x-2013995883705073755
+x-2011529683893211644

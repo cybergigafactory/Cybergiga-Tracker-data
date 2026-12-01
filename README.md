@@ -54,3 +54,29 @@ Die Datei wird von Hand gepflegt, nicht vom stündlichen Texas-Workflow. Die Sei
 - `delta_model_y_1d` / `delta_model_y_1w`: Model Y (Präfix `7SAYGDEE`), eigenes Archiv ab 11.11.2026.
 - `history` enthält je Tag `registered_total` (Cybercab), `tesla_total` und `model_y`. Die Tage 11.11. und 12.11.2026 wurden aus den eigenen Commits fdcf1fa und 25e1958 nachgetragen.
 - Bis 13.11.2026 hing `states.json` nur den heutigen Live-Punkt an, eigene Vortage fielen wieder aus der Linie. Jetzt bleiben alle eigenen Tageswerte stehen.
+
+
+## Suchindex für die Seite /suche
+
+`search-index.json` enthält Titel, Datum, Kurztext und Volltext der öffentlichen
+Artikel sowie der Nischen-Posts von cybergigafactory.grok.me. Die Datei wird
+zweimal täglich (05:17 und 17:17 UTC) neu gebaut, plus per workflow_dispatch.
+Ein Commit entsteht nur, wenn sich der Inhalt geändert hat.
+
+Das Skript `scripts/update_search_index.py` liest die Live-Seiten /artikel,
+/posts und /posts/archiv. Zusätzliche Artikel-Slugs stehen in
+`data/search-artikel-extra.txt` (nötig, solange eine bestehende Seite noch
+nicht in der Artikelliste hängt). Posts ohne Nischenbegriff (Elon Musk, Tesla,
+SpaceX, xAI, Starlink, Neuralink, Robotaxi, FSD, Optimus und nahe Verwandte)
+werden weggelassen. Der Filter ist tokenfrei. Wenn der Kurztext auf der Seite
+abgeschnitten ist, holt das Skript den Volltext einmal über fxtwitter, ohne
+X-API und ohne Token.
+
+Die Seite darf die Datei per raw.githubusercontent.com lesen, Ausweichadresse
+jsDelivr, analog zu `tad-fsd.json`.
+
+Lokal:
+
+```
+python3 scripts/update_search_index.py
+```
