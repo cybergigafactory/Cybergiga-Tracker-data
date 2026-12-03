@@ -1,20 +1,47 @@
 {
-  "generated_at": "2026-12-02T14:29:16Z",
+  "generated_at": "2026-12-03T18:53:45Z",
   "source": "live-listen+extra-slugs",
   "counts": {
     "artikel": 56,
-    "posts": 25,
-    "posts_entfernt": 1
+    "posts": 28,
+    "posts_entfernt": 0
   },
   "items": [
     {
-      "id": "2128100098651406548",
+      "id": "2128553370294055293",
       "typ": "post",
-      "title": "Für meine deutschen Follower fasse ich mal kurz zusammen, was ich darüber…",
-      "date": "2026-12-02",
-      "teaser": "Für meine deutschen Follower fasse ich mal kurz zusammen, was ich darüber denke. Für viele von euch, die das Thema @Tesla, @SpaceX und @grok @bot weniger verfolgen könnte es lächerlich erscheinen, immer noch sehr wert…",
+      "title": "SI-Concepts by Cybergigafactory Drei Tesla Semi im Konvoi durch die Wüste…",
+      "date": "2026-12-03",
+      "teaser": "SI-Concepts by Cybergigafactory Drei Tesla Semi im Konvoi durch die Wüste bei Nacht, ganz ohne Dieselwolke. Die anderen Truckhersteller sehen davon wohl nur die Rücklichter. @Tesla",
       "body": "",
-      "url": "https://x.com/cybergigafacto1/status/2128100098651406548"
+      "url": "https://x.com/cybergigafacto1/status/2128553370294055293"
+    },
+    {
+      "id": "2128523166376960122",
+      "typ": "post",
+      "title": "2,41 Mrd",
+      "date": "2026-12-03",
+      "teaser": "2,41 Mrd. $ hat SpaceX in den ersten neun Monaten 2026 ausgegeben, um 25 Mio. eigene Aktien von heutigen und früheren xAI-Mitarbeitern zurückzukaufen. Bei gut 13,58 Mrd. ausstehenden Aktien sind das knapp 0,2 %. Warum…",
+      "body": "",
+      "url": "https://x.com/cybergigafacto1/status/2128523166376960122"
+    },
+    {
+      "id": "2128512437993324608",
+      "typ": "post",
+      "title": "Ich bin kein Amerikaner aber die Flagge auf dem Boden durch die LED Leiste…",
+      "date": "2026-12-03",
+      "teaser": "Ich bin kein Amerikaner aber die Flagge auf dem Boden durch die LED Leiste des @Tesla @robotaxi Cybercab ist schon ne geile Location 😅",
+      "body": "",
+      "url": "https://x.com/cybergigafacto1/status/2128512437993324608"
+    },
+    {
+      "id": "2128492987680223663",
+      "typ": "post",
+      "title": "Elons letzte Worte: „Das Space Shuttle brauchte rund neun Monate…",
+      "date": "2026-12-03",
+      "teaser": "Elons letzte Worte: „Das Space Shuttle brauchte rund neun Monate Überholung zwischen den Flügen. Starship dagegen soll sofort wieder fliegen, wie ein Flugzeug.“ \"the shuttle … would take something like nine months to…",
+      "body": "",
+      "url": "https://x.com/cybergigafacto1/status/2128492987680223663"
     },
     {
       "id": "2125916143806202045",
