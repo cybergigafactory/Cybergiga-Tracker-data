@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "registered_total": 1107,
-  "delta_1d": 0,
-  "delta_1w": 285,
-  "delta_total_1d": 0,
-  "delta_total_1w": 285,
+  "registered_total": 1224,
+  "delta_1d": 117,
+  "delta_1w": 117,
+  "delta_total_1d": 117,
+  "delta_total_1w": 117,
   "delta_model_y_1d": 0,
   "delta_model_y_1w": 0,
   "delta_basis": "Vergleich mit dem Stand am Ende des UTC-Vortags bzw. vor 7 UTC-Tagen (letzter bekannter Wert an oder vor dem Stichtag). delta_total_* nutzt dieselbe Texas-Reihe wie die Linie in states.json.",
-  "last_updated": "2026-12-02T17:30:50Z",
+  "last_updated": "2026-12-03T19:35:24Z",
   "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles",
   "source_name": "Texas DMV (TxMCCS)",
-  "tesla_registered_tx": 1841,
+  "tesla_registered_tx": 1958,
   "model_y_registered_tx": 734,
   "unclassified_vin_count": 0,
   "vin_prefix_cybercab": "5YJAJEEU",
@@ -148,6 +148,12 @@
       "date": "2026-12-02",
       "registered_total": 1107,
       "tesla_total": 1841,
+      "model_y": 734
+    },
+    {
+      "date": "2026-12-03",
+      "registered_total": 1224,
+      "tesla_total": 1958,
       "model_y": 734
     }
   ]

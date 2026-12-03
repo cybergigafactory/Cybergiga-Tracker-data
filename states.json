@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "last_updated": "2026-12-02T17:30:50Z",
+  "last_updated": "2026-12-03T19:35:24Z",
   "title": "Tesla-Robotaxis nach Bundesstaat",
   "metric": "Zugelassene Tesla-Robotaxis, soweit amtlich belegt. Das ist nicht die Zahl der Autos auf der Straße.",
   "y_axis": "Die Y-Achse richtet sich nach dem Staat mit der höchsten belegten Zahl (aktuell Texas).",
@@ -15,9 +15,9 @@
       "id": "TX",
       "name": "Texas",
       "color": "#FF6A00",
-      "current": 1841,
-      "cybercab_current": 1107,
-      "as_of": "2026-12-02",
+      "current": 1958,
+      "cybercab_current": 1224,
+      "as_of": "2026-12-03",
       "status": "offiziell und live",
       "source_name": "Texas DMV (TxMCCS). Historische Punkte bis 10.11.2026: robotaxistats (CC BY 4.0) und ein Wayback-API-Snapshot.",
       "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles",
@@ -494,6 +494,16 @@
           "source_name": "Texas DMV (TxMCCS), eigener Snapshot",
           "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles",
           "cybercab": 1107
+        },
+        {
+          "date": "2026-12-03",
+          "value": 1958,
+          "dash": false,
+          "status": "offiziell und live",
+          "origin": "cybergiga-snapshot",
+          "source_name": "Texas DMV (TxMCCS), eigener Snapshot",
+          "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles",
+          "cybercab": 1224
         }
       ]
     },
