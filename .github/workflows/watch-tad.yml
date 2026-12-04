@@ -1,0 +1,75 @@
+name: Watch TAD
+
+on:
+  schedule:
+    # 07:35 UTC: in Berlin Winter 08:35, Sommer 09:35, vor der alten Pruefzeit 10:20
+    - cron: "35 7 * * *"
+  workflow_dispatch:
+    inputs:
+      test_signal:
+        description: "true = POST {\"signal\":\"test\"} an den Webhook"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch-tad
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Quelle pruefen und State schreiben
+        env:
+          TAD_WEBHOOK_URL: ${{ secrets.TAD_WEBHOOK_URL }}
+          TAD_WEBHOOK_KEY: ${{ secrets.TAD_WEBHOOK_KEY }}
+        run: |
+          set -u
+          # Abruffehler behandelt das Skript selbst (Retry, Zaehler, Exit 0).
+          # Ein zweiter Versuch nur bei unerwartetem Absturz (Exit ungleich 0), Pause 60 s.
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.test_signal }}" = "true" ]; then
+            ARGS="--test-signal"
+          else
+            ARGS=""
+          fi
+          for attempt in 1 2; do
+            if python3 scripts/watch_tad.py $ARGS; then
+              exit 0
+            fi
+            if [ "$attempt" = 1 ]; then
+              echo "::warning::Versuch 1 unerwartet fehlgeschlagen, neuer Versuch in 60 s"
+              sleep 60
+            fi
+          done
+          exit 1
+
+      - name: Commit nur bei Aenderung
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tad-watch-state.json
+          if git diff --cached --quiet; then
+            echo "Keine Aenderung, kein Commit."
+          else
+            git commit -m "TAD-Watch State $(date -u +%Y-%m-%dT%H:%MZ)"
+            for attempt in 1 2 3; do
+              git push && break
+              if [ "$attempt" = 3 ]; then exit 1; fi
+              echo "::warning::Push Versuch $attempt fehlgeschlagen, rebase und neuer Versuch"
+              sleep $((attempt * 10))
+              git pull --rebase
+            done
+          fi
