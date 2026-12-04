@@ -1,12 +1,21 @@
 {
-  "generated_at": "2026-12-03T18:53:45Z",
+  "generated_at": "2026-12-04T09:02:50Z",
   "source": "live-listen+extra-slugs",
   "counts": {
     "artikel": 56,
-    "posts": 28,
+    "posts": 27,
     "posts_entfernt": 0
   },
   "items": [
+    {
+      "id": "2128764770174005454",
+      "typ": "post",
+      "title": "Elons letzte Worte: „Ich weiß die genaue Zahl nicht, aber es könnten…",
+      "date": "2026-12-04",
+      "teaser": "Elons letzte Worte: „Ich weiß die genaue Zahl nicht, aber es könnten Hunderte Leben sein. Hunderte Leben wurden gerettet, weil Starlink die einzige Verbindung bei einer Naturkatastrophe war.“ \"I'm not sure what the co…",
+      "body": "",
+      "url": "https://x.com/cybergigafacto1/status/2128764770174005454"
+    },
     {
       "id": "2128553370294055293",
       "typ": "post",
@@ -24,24 +33,6 @@
       "teaser": "2,41 Mrd. $ hat SpaceX in den ersten neun Monaten 2026 ausgegeben, um 25 Mio. eigene Aktien von heutigen und früheren xAI-Mitarbeitern zurückzukaufen. Bei gut 13,58 Mrd. ausstehenden Aktien sind das knapp 0,2 %. Warum…",
       "body": "",
       "url": "https://x.com/cybergigafacto1/status/2128523166376960122"
-    },
-    {
-      "id": "2128512437993324608",
-      "typ": "post",
-      "title": "Ich bin kein Amerikaner aber die Flagge auf dem Boden durch die LED Leiste…",
-      "date": "2026-12-03",
-      "teaser": "Ich bin kein Amerikaner aber die Flagge auf dem Boden durch die LED Leiste des @Tesla @robotaxi Cybercab ist schon ne geile Location 😅",
-      "body": "",
-      "url": "https://x.com/cybergigafacto1/status/2128512437993324608"
-    },
-    {
-      "id": "2128492987680223663",
-      "typ": "post",
-      "title": "Elons letzte Worte: „Das Space Shuttle brauchte rund neun Monate…",
-      "date": "2026-12-03",
-      "teaser": "Elons letzte Worte: „Das Space Shuttle brauchte rund neun Monate Überholung zwischen den Flügen. Starship dagegen soll sofort wieder fliegen, wie ein Flugzeug.“ \"the shuttle … would take something like nine months to…",
-      "body": "",
-      "url": "https://x.com/cybergigafacto1/status/2128492987680223663"
     },
     {
       "id": "2125916143806202045",
