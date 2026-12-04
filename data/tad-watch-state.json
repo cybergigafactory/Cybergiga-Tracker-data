@@ -197,5 +197,108 @@
       "date": "2026-10-16",
       "source_url": "https://www.mindop.sk/media/tlacove-spravy/detail/slovensko-umoznilo-ciastocne-autonomne-riadenie-aut"
     }
-  ]
+  ],
+  "world": {
+    "hash": "50d7564088d2f9fde4ea07828e11e4fa1ac78d884b0d9676c17a0623b00a1cb4",
+    "fetched_at": "2026-12-04T10:49:55Z",
+    "last_verified": "November 21, 2026",
+    "fetch_errors": 0,
+    "quelle_kaputt_sent": false,
+    "countries": [
+      {
+        "iso": "AU",
+        "name": "Australia",
+        "status": "approved",
+        "date": "2025-09-18",
+        "source_url": "https://autofile.co.nz/tesla-launches-full-self-driving-in-nz-",
+        "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "CA",
+        "name": "Canada",
+        "status": "approved",
+        "date": "2022-03-26",
+        "source_url": "https://driveteslacanada.ca/news/fsd-beta-finally-arrives-in-canada-with-2022-4-5-20-software-update/",
+        "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "CH",
+        "name": "Switzerland",
+        "status": "non_eu",
+        "date": null,
+        "source_url": null,
+        "origin": "slashrsm/weneedfsd_eu"
+      },
+      {
+        "iso": "CN",
+        "name": "China",
+        "status": "approved",
+        "date": "2026-05-21",
+        "source_url": "https://carnewschina.com/2026/05/21/tesla-officially-confirms-fsd-supervised-support-for-china-market/",
+        "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "GB",
+        "name": "United Kingdom",
+        "status": "non_eu",
+        "date": null,
+        "source_url": null,
+        "origin": "slashrsm/weneedfsd_eu"
+      },
+      {
+        "iso": "KR",
+        "name": "South Korea",
+        "status": "approved",
+        "date": "2025-11-24",
+        "source_url": "https://www.yeslak.com/blogs/tesla-news-insights/tesla-fsd-supervised-officially-launches-in-south-korea",
+        "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "MX",
+        "name": "Mexico",
+        "status": "approved",
+        "date": "2025-02-11",
+        "source_url": "https://www.teslarati.com/tesla-fsd-supervised-rollout-mexico/",
+        "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "NO",
+        "name": "Norway",
+        "status": "non_eu",
+        "date": null,
+        "source_url": "https://www.vegvesen.no/fag/trafikk/its-portalen/its-i-statens-vegvesen/metr/forerstottesystemer/",
+        "origin": "slashrsm/weneedfsd_eu"
+      },
+      {
+        "iso": "NZ",
+        "name": "New Zealand",
+        "status": "approved",
+        "date": "2025-09-18",
+        "source_url": "https://autofile.co.nz/tesla-launches-full-self-driving-in-nz-",
+        "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "PR",
+        "name": "Puerto Rico",
+        "status": "approved",
+        "date": "2025-09-18",
+        "source_url": "https://autofile.co.nz/tesla-launches-full-self-driving-in-nz-",
+        "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "US",
+        "name": "United States",
+        "status": "approved",
+        "date": "2020-10-20",
+        "source_url": "https://www.engadget.com/tesla-full-self-driving-beta-october-20-171500591.html",
+        "origin": "fsdmap.strics.at"
+      }
+    ],
+    "supplement": {
+      "source": "slashrsm/weneedfsd_eu",
+      "fetch_errors": 0,
+      "quelle_kaputt_sent": false,
+      "as_of": "2026-11-27"
+    }
+  }
 }
