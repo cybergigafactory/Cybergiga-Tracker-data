@@ -1,4 +1,6 @@
 name: Watch TAD
+# EU (tad-tracker.eu) plus Weltquelle (fsdmap.strics.at, Ergaenzung GB/CH/NO).
+# Ein Webhook-POST pro Lauf, State nur bei Aenderung, Erholung, Baseline oder Heartbeat.
 
 on:
   schedule:
