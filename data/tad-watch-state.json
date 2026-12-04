@@ -1,0 +1,201 @@
+{
+  "hash": "67ec1963138159265a6943a808526d380c50db106bb8c870a671f849d1178b56",
+  "source_last_updated": "2026-11-30",
+  "fetched_at": "2026-12-04T09:31:51Z",
+  "last_heartbeat": "2026-12-04T09:31:51Z",
+  "fetch_errors": 0,
+  "quelle_kaputt_sent": false,
+  "eu_approved": false,
+  "next_milestone": "EU-Abstimmung im Technischen Ausschuss Kraftfahrzeuge (TCMV) – Sitzung am 15. Dezember 2026, laut Tagesordnungsentwurf „mit möglicher Abstimmung“ (nicht sicher)",
+  "countries": [
+    {
+      "iso": "AT",
+      "name": "Österreich",
+      "status": "open",
+      "date": "2026-07-07",
+      "source_url": "https://infothek.bmimi.gv.at/neue-rechtliche-entwicklungen-bei-fahrerassistenzsystemen/"
+    },
+    {
+      "iso": "BE",
+      "name": "Belgien",
+      "status": "approved",
+      "date": "2026-06-10",
+      "source_url": "https://evxl.co/2026/06/10/tesla-fsd-belgium-denmark-approval/"
+    },
+    {
+      "iso": "BG",
+      "name": "Bulgarien",
+      "status": "open",
+      "date": null,
+      "source_url": null
+    },
+    {
+      "iso": "CY",
+      "name": "Zypern",
+      "status": "open",
+      "date": null,
+      "source_url": null
+    },
+    {
+      "iso": "CZ",
+      "name": "Tschechien",
+      "status": "approved",
+      "date": "2026-09-21",
+      "source_url": "https://md.gov.cz/Media/Media-a-tiskove-zpravy/Ceska-republika-uznala-prozatimni-schvaleni-system"
+    },
+    {
+      "iso": "DE",
+      "name": "Deutschland",
+      "status": "review",
+      "date": "2026-10-06",
+      "source_url": "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Digitalisierung-der-Mobilitaet/aktueller-stand-tesla-assistenzsysteme.html"
+    },
+    {
+      "iso": "DK",
+      "name": "Dänemark",
+      "status": "approved",
+      "date": "2026-06-09",
+      "source_url": "https://electrek.co/2026/06/09/tesla-fsd-approved-denmark-fourth-european-country/"
+    },
+    {
+      "iso": "EE",
+      "name": "Estland",
+      "status": "approved",
+      "date": "2026-05-29",
+      "source_url": "https://estonianworld.com/technology/estonia-approves-teslas-self-driving-system-for-its-roads/"
+    },
+    {
+      "iso": "ES",
+      "name": "Spanien",
+      "status": "review",
+      "date": null,
+      "source_url": "https://x.com/mgualdo/status/2080338935620800589"
+    },
+    {
+      "iso": "FI",
+      "name": "Finnland",
+      "status": "approved",
+      "date": "2026-11-10",
+      "source_url": "https://www.traficom.fi/en/news/teslas-driver-assistance-system-now-permitted-finnish-roads"
+    },
+    {
+      "iso": "FR",
+      "name": "Frankreich",
+      "status": "review",
+      "date": "2026-09-03",
+      "source_url": "https://www.reuters.com/technology/france-starts-tests-teslas-self-driving-tech-2026-09-03/"
+    },
+    {
+      "iso": "GR",
+      "name": "Griechenland",
+      "status": "review",
+      "date": null,
+      "source_url": "https://etsc.eu/lithuania-and-estonia-authorise-tesla-fsd-with-belgium-and-greece-fast-tracking/"
+    },
+    {
+      "iso": "HR",
+      "name": "Kroatien",
+      "status": "approved",
+      "date": "2026-09-29",
+      "source_url": "https://n1info.hr/magazin/auto/teslin-sustav-samostalne-voznje-s-nadzorom-odobren-u-hrvatskoj/"
+    },
+    {
+      "iso": "HU",
+      "name": "Ungarn",
+      "status": "review",
+      "date": "2026-11-15",
+      "source_url": "https://www.portfolio.hu/uzlet/20261115/tanacs-zoltan-elarulta-mikor-engedelyezhetik-a-tesla-onvezeto-funkciojat-magyarorszagon-876542"
+    },
+    {
+      "iso": "IE",
+      "name": "Irland",
+      "status": "review",
+      "date": null,
+      "source_url": "https://electrek.co/2026/06/09/tesla-fsd-approved-denmark-fourth-european-country/"
+    },
+    {
+      "iso": "IT",
+      "name": "Italien",
+      "status": "approved",
+      "date": "2026-11-20",
+      "source_url": "https://electrek.co/2026/11/20/tesla-fsd-italy-approval-assisted-driving/"
+    },
+    {
+      "iso": "LT",
+      "name": "Litauen",
+      "status": "approved",
+      "date": "2026-05-20",
+      "source_url": "https://electrek.co/2026/05/20/tesla-fsd-lithuania-second-european-country/"
+    },
+    {
+      "iso": "LU",
+      "name": "Luxemburg",
+      "status": "open",
+      "date": "2026-10-20",
+      "source_url": "https://wdocs-pub.chd.lu/docs/Dossier_Question_ecrite00051443/20261020_ReponseParlementaire.pdf"
+    },
+    {
+      "iso": "LV",
+      "name": "Lettland",
+      "status": "approved",
+      "date": "2026-10-26",
+      "source_url": "https://www.apollo.lv/8571479/csdd-atzist-niderlande-izsniegto-provizorisko-apstiprinajumu-tesla-izstradatajai-vaditaja-paligsistemai"
+    },
+    {
+      "iso": "MT",
+      "name": "Malta",
+      "status": "open",
+      "date": null,
+      "source_url": null
+    },
+    {
+      "iso": "NL",
+      "name": "Niederlande",
+      "status": "approved",
+      "date": "2026-04-10",
+      "source_url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands"
+    },
+    {
+      "iso": "PL",
+      "name": "Polen",
+      "status": "open",
+      "date": null,
+      "source_url": null
+    },
+    {
+      "iso": "PT",
+      "name": "Portugal",
+      "status": "open",
+      "date": null,
+      "source_url": null
+    },
+    {
+      "iso": "RO",
+      "name": "Rumänien",
+      "status": "open",
+      "date": null,
+      "source_url": null
+    },
+    {
+      "iso": "SE",
+      "name": "Schweden",
+      "status": "review",
+      "date": "2026-06-18",
+      "source_url": "https://electrek.co/2026/06/18/sweden-tesla-fsd-speeding-eu-vote/"
+    },
+    {
+      "iso": "SI",
+      "name": "Slowenien",
+      "status": "approved",
+      "date": "2026-09-07",
+      "source_url": "https://www.gov.si/novice/2026-09-08-slovenija-odpira-vrata-naprednim-tehnologijam-avtomatizirane-voznje/"
+    },
+    {
+      "iso": "SK",
+      "name": "Slowakei",
+      "status": "approved",
+      "date": "2026-10-16",
+      "source_url": "https://www.mindop.sk/media/tlacove-spravy/detail/slovensko-umoznilo-ciastocne-autonomne-riadenie-aut"
+    }
+  ]
+}
