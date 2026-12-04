@@ -277,8 +277,6 @@ def main(argv: list[str] | None = None) -> int:
     hb = parse_iso(state["last_heartbeat"])
     if hb is None or now_utc() - hb >= timedelta(days=HEARTBEAT_DAYS):
         state["last_heartbeat"] = now_iso()
-        if not is_baseline and not signal_a and not signal_b:
-            print("Stiller Heartbeat (14 Tage)")
 
     if is_baseline:
         print("Erster Lauf: Baseline geschrieben, kein POST")
@@ -311,7 +309,15 @@ def main(argv: list[str] | None = None) -> int:
             print("State bleibt unveraendert, weil der Webhook nicht zugestellt wurde")
     else:
         print("Keine Aenderung (A/B), kein POST")
-        write_json(state_path, state)
+        # State nur schreiben bei Erholung (Fehlerzaehler) oder Heartbeat, sonst kein Commit.
+        recover = bool((previous or {}).get("fetch_errors") or (previous or {}).get("quelle_kaputt_sent"))
+        heartbeat = bool(hb is None or now_utc() - hb >= timedelta(days=HEARTBEAT_DAYS))
+        if recover or heartbeat:
+            if heartbeat:
+                print("Stiller Heartbeat (14 Tage)")
+            write_json(state_path, state)
+        else:
+            print("State unveraendert, kein Schreiben")
 
     if args.test_signal:
         webhook_status = post_webhook({"signal": "test"})
