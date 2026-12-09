@@ -199,8 +199,8 @@
     }
   ],
   "world": {
-    "hash": "50d7564088d2f9fde4ea07828e11e4fa1ac78d884b0d9676c17a0623b00a1cb4",
-    "fetched_at": "2026-12-04T10:49:55Z",
+    "hash": "ebacc73a1d5b43c02b99031b8873fe31fb5bb6f43979ae34ab0d550c171016a6",
+    "fetched_at": "2026-12-09T22:43:50Z",
     "last_verified": "November 21, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
@@ -226,7 +226,7 @@
         "name": "Switzerland",
         "status": "non_eu",
         "date": null,
-        "source_url": null,
+        "source_url": "https://www.teslers.it/16106/fsd-svizzera-tesla-assisted-driving-richiesta-ustra",
         "origin": "slashrsm/weneedfsd_eu"
       },
       {
