@@ -199,9 +199,9 @@
     }
   ],
   "world": {
-    "hash": "ebacc73a1d5b43c02b99031b8873fe31fb5bb6f43979ae34ab0d550c171016a6",
-    "fetched_at": "2026-12-09T22:43:50Z",
-    "last_verified": "November 21, 2026",
+    "hash": "81096777c397e55a8c99972000b1f7b3d7aec2c77b71209070ec211597c36cb4",
+    "fetched_at": "2026-12-12T23:19:28Z",
+    "last_verified": "December 12, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
     "countries": [
@@ -234,7 +234,7 @@
         "name": "China",
         "status": "approved",
         "date": "2026-05-21",
-        "source_url": "https://carnewschina.com/2026/05/21/tesla-officially-confirms-fsd-supervised-support-for-china-market/",
+        "source_url": "https://www.tesla.cn/support/tesla-assisted-driving",
         "origin": "fsdmap.strics.at"
       },
       {
