@@ -1,38 +1,29 @@
 {
-  "generated_at": "2026-12-16T01:19:33Z",
+  "generated_at": "2026-12-16T16:04:14Z",
   "source": "live-listen+extra-slugs",
   "counts": {
     "artikel": 56,
-    "posts": 27,
-    "posts_entfernt": 1
+    "posts": 26,
+    "posts_entfernt": 0
   },
   "items": [
     {
-      "id": "2132932216955007235",
+      "id": "2133211548973699156",
       "typ": "post",
-      "title": "Der erste Super Heavy ist in Florida",
-      "date": "2026-12-15",
-      "teaser": "Der erste Super Heavy ist in Florida. @SpaceX hat den Booster ans Kennedy Space Center der NASA gebracht, ein Schritt näher am ersten Starship-Start von Florida aus. Elon hat dafür schon den Januar genannt: Dann soll…",
-      "body": "",
-      "url": "https://x.com/cybergigafacto1/status/2132932216955007235"
+      "title": "Bolivien: Ein Geschäftsmann und seine Tochter wurden laut bei der Ankunft…",
+      "date": "2026-12-16",
+      "teaser": "Bolivien: Ein Geschäftsmann und seine Tochter wurden laut @niccruzpatane bei der Ankunft zu Hause rund zwölfmal beschossen, mit 9-mm- und 5,56-mm-Munition. Laut @niccruzpatane durchschlug keine der Kugeln den Cybertru…",
+      "body": "Bolivien: Ein Geschäftsmann und seine Tochter wurden laut @niccruzpatane bei der Ankunft zu Hause rund zwölfmal beschossen, mit 9-mm- und 5,56-mm-Munition.\n\nLaut @niccruzpatane durchschlug keine der Kugeln den Cybertruck.\n\n@Teslarati schreibt, keine der Kugeln mehrerer Schützen sei in die Kabine gelangt. Alle Insassen seien sicher geblieben.\nA businessman and his daughter in Bolivia were shot at around 12 times with 9 mm and 5.56 mm rifle rounds while arriving home.\n\nNone of the bullets penetrated the Cybertruck.",
+      "url": "https://x.com/cybergigafacto1/status/2133211548973699156"
     },
     {
-      "id": "2132902089042862287",
+      "id": "2133196447902236788",
       "typ": "post",
-      "title": "Ja aus Brüssel: Der Fachausschuss der EU-Staaten (TCMV) hat heute für…",
-      "date": "2026-12-15",
-      "teaser": "Ja aus Brüssel: Der Fachausschuss der EU-Staaten (TCMV) hat heute für Tesla Assisted Driving gestimmt. Damit kann die Kommission den Beschluss fassen, der den Niederlanden die EU-weite Typgenehmigung für TAD erlaubt.…",
+      "title": "Deutschland hat im TCMV für die EU-weite Anerkennung von Tesla Assisted…",
+      "date": "2026-12-16",
+      "teaser": "Deutschland hat im TCMV für die EU-weite Anerkennung von Tesla Assisted Driving gestimmt. Das schreibt das @BMV in seiner Pressemitteilung von gestern. Was Tesla laut BMV dafür am System geändert hat: Speed Offset höc…",
       "body": "",
-      "url": "https://x.com/cybergigafacto1/status/2132902089042862287"
-    },
-    {
-      "id": "2132876903778328957",
-      "typ": "post",
-      "title": "Sie hat es verstanden",
-      "date": "2026-12-15",
-      "teaser": "Sie hat es verstanden. 😉 @Tesla",
-      "body": "",
-      "url": "https://x.com/cybergigafacto1/status/2132876903778328957"
+      "url": "https://x.com/cybergigafacto1/status/2133196447902236788"
     },
     {
       "id": "2125916143806202045",
@@ -289,9 +280,9 @@
     {
       "id": "2090004789656424706",
       "typ": "post",
-      "title": "Es ist sehr schön zu sehen, wie immer mehr Leute sich für einen entscheiden",
+      "title": "Zweitausend Freikilometer",
       "date": "2026-08-19",
-      "teaser": "Es ist sehr schön zu sehen, wie immer mehr Leute sich für einen @Tesla entscheiden. Erst einmal danke an Jeden, der sich so entscheidet! Es ist noch schöner zu wissen, dass die Sicherheit auf unseren Straßen sich dami…",
+      "teaser": "Immer mehr entscheiden sich für Tesla. Die Kilometer kommen schneller, als man sie verfährt.",
       "body": "",
       "url": "https://x.com/cybergigafacto1/status/2090004789656424706"
     },
@@ -316,10 +307,10 @@
     {
       "id": "2089747653173104806",
       "typ": "post",
-      "title": "https://x.com/SpaceX/status/2085366782269817116/video/1",
+      "title": "SpaceX: „The foundations for an exciting future are being built in Texas",
       "date": "2026-08-18",
-      "teaser": "Eigene Advanced-Chips statt ewiger Foundry-Warteschlange: Chip, Satellit, Rakete.",
-      "body": "https://x.com/SpaceX/status/2085366782269817116/video/1\n\nSpaceX: „The foundations for an exciting future are being built in Texas. Next up: Terafab.“\n\nEigene Advanced-Chips statt ewiger Foundry-Warteschlange – und davon profitieren am Ende nicht nur Orbit-Compute, sondern die ganze Muskonomy: FSD-Training, Optimus, Robotaxi, Energie-Software und alles, was hungrig nach Rechenleistung ist.\n\nRegionalisierung, weniger Single-Point Taiwan – Chip, Satellit und Rakete unter einem Dach.\n\nZukunftszahlen bleiben Szenario. Die Richtung ist trotzdem klar.\n@SpaceX @Tesla",
+      "teaser": "SpaceX: „The foundations for an exciting future are being built in Texas. Next up: Terafab.“ Eigene Advanced-Chips statt ewiger Foundry-Warteschlange – und davon profitieren am Ende nicht nur Orbit-Compute, sondern di…",
+      "body": "",
       "url": "https://x.com/cybergigafacto1/status/2089747653173104806"
     },
     {
