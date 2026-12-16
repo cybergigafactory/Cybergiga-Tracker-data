@@ -199,12 +199,20 @@
     }
   ],
   "world": {
-    "hash": "81096777c397e55a8c99972000b1f7b3d7aec2c77b71209070ec211597c36cb4",
-    "fetched_at": "2026-12-12T23:19:28Z",
-    "last_verified": "December 12, 2026",
+    "hash": "8bc64ac9106200a265fb31ad33a54035067d1394e146538c7030d078faed0c1a",
+    "fetched_at": "2026-12-16T03:06:10Z",
+    "last_verified": "December 16, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
     "countries": [
+      {
+        "iso": "AR",
+        "name": "Argentina",
+        "status": "approved",
+        "date": "2026-12-11",
+        "source_url": "https://teslanorth.com/2026/12/14/tesla-fsd-south-america-rollout-2026-46-3-2/",
+        "origin": "fsdmap.strics.at"
+      },
       {
         "iso": "AU",
         "name": "Australia",
@@ -230,11 +238,27 @@
         "origin": "slashrsm/weneedfsd_eu"
       },
       {
+        "iso": "CL",
+        "name": "Chile",
+        "status": "approved",
+        "date": "2026-12-11",
+        "source_url": "https://teslanorth.com/2026/12/14/tesla-fsd-south-america-rollout-2026-46-3-2/",
+        "origin": "fsdmap.strics.at"
+      },
+      {
         "iso": "CN",
         "name": "China",
         "status": "approved",
         "date": "2026-05-21",
         "source_url": "https://www.tesla.cn/support/tesla-assisted-driving",
+        "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "CO",
+        "name": "Colombia",
+        "status": "approved",
+        "date": "2026-12-11",
+        "source_url": "https://teslanorth.com/2026/12/14/tesla-fsd-south-america-rollout-2026-46-3-2/",
         "origin": "fsdmap.strics.at"
       },
       {
@@ -292,13 +316,21 @@
         "date": "2020-10-20",
         "source_url": "https://www.engadget.com/tesla-full-self-driving-beta-october-20-171500591.html",
         "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "UY",
+        "name": "Uruguay",
+        "status": "approved",
+        "date": "2026-12-11",
+        "source_url": "https://teslanorth.com/2026/12/14/tesla-fsd-south-america-rollout-2026-46-3-2/",
+        "origin": "fsdmap.strics.at"
       }
     ],
     "supplement": {
       "source": "slashrsm/weneedfsd_eu",
       "fetch_errors": 0,
       "quelle_kaputt_sent": false,
-      "as_of": "2026-12-04"
+      "as_of": "2026-12-15"
     }
   }
 }
