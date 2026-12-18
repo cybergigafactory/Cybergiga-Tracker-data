@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "last_updated": "2026-12-12T05:56:01Z",
+  "last_updated": "2026-12-18T16:20:03Z",
   "first_snapshot_at": "2026-11-11T11:46:49Z",
   "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles",
   "company_id": "81edcff1-8a6e-4ed0-be1f-60668515e223",
   "company_name": "Tesla Robotaxi, LLC",
-  "registered_total": 1561,
-  "tesla_registered_tx": 2295,
+  "registered_total": 1613,
+  "tesla_registered_tx": 2347,
   "model_y_registered_tx": 734,
   "unclassified_vin_count": 0,
   "vin_prefix_cybercab": "5YJAJEEU",
@@ -464,6 +464,22 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU0VA005778",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA005795",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA005800",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA005845",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU0VA005862",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
@@ -472,20 +488,44 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU0VA005909",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA005912",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU0VA005926",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA005943",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU0VA005957",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU0VA005974",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU0VA005988",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU0VA006008",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU0VA006011",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA006039",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU0VA006042",
@@ -504,12 +544,28 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU0VA006106",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA006123",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU0VA006154",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
       "vin": "5YJAJEEU0VA006171",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA006185",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA006204",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU0VA006218",
@@ -524,8 +580,16 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU0VA006249",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU0VA006252",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU0VA006266",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU1TA001610",
@@ -992,6 +1056,14 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU1VA005773",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU1VA005787",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU1VA005806",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
@@ -1012,12 +1084,28 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU1VA005935",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU1VA005952",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU1VA005983",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU1VA005997",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
       "vin": "5YJAJEEU1VA006003",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU1VA006048",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU1VA006051",
@@ -1028,6 +1116,18 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU1VA006082",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU1VA006115",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU1VA006129",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU1VA006146",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
@@ -1036,8 +1136,20 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU1VA006180",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU1VA006213",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU1VA006227",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU1VA006244",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU1VA006258",
@@ -1556,6 +1668,10 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU2VA005779",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU2VA005782",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
@@ -1568,12 +1684,32 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU2VA005880",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU2VA005894",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU2VA005913",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU2VA005958",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU2VA005961",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU2VA005992",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU2VA006026",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU2VA006043",
@@ -1584,6 +1720,10 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU2VA006060",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU2VA006110",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
@@ -1592,12 +1732,32 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU2VA006155",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU2VA006169",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU2VA006172",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU2VA006219",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
       "vin": "5YJAJEEU2VA006222",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU2VA006267",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU2VA006270",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU3TA002449",
@@ -2104,12 +2264,20 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU3VA005791",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU3VA005807",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
       "vin": "5YJAJEEU3VA005810",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU3VA005824",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU3VA005838",
@@ -2120,8 +2288,20 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU3VA005855",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU3VA005869",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU3VA005872",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU3VA005919",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU3VA005922",
@@ -2140,6 +2320,10 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU3VA005970",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU3VA005984",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
@@ -2148,12 +2332,36 @@
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU3VA006018",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU3VA006021",
       "first_seen_at": "2026-12-12T05:56:01Z"
     },
     {
+      "vin": "5YJAJEEU3VA006035",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU3VA006052",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU3VA006083",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
+      "vin": "5YJAJEEU3VA006102",
+      "first_seen_at": "2026-12-18T16:20:03Z"
+    },
+    {
       "vin": "5YJAJEEU3VA006133",
       "first_seen_at": "2026-12-12T05:56:01Z"
+    },
+    {
+      "vin": "5YJAJEEU3VA006147",
+      "first_seen_at": "2026-12-18T16:20:03Z"
     },
     {
       "vin": "5YJAJEEU3VA006200",
