@@ -1,8 +1,8 @@
 {
   "hash": "fc2eb4be21e3951179cf552d4b4811fe41d3605b76ec908ad82efcce08f919b9",
-  "source_last_updated": "2026-12-05",
-  "fetched_at": "2026-12-05T16:31:40Z",
-  "last_heartbeat": "2026-12-04T09:31:51Z",
+  "source_last_updated": "2026-12-09",
+  "fetched_at": "2026-12-18T14:18:12Z",
+  "last_heartbeat": "2026-12-18T14:18:12Z",
   "fetch_errors": 0,
   "quelle_kaputt_sent": false,
   "eu_approved": false,
@@ -200,7 +200,7 @@
   ],
   "world": {
     "hash": "8bc64ac9106200a265fb31ad33a54035067d1394e146538c7030d078faed0c1a",
-    "fetched_at": "2026-12-17T14:33:58Z",
+    "fetched_at": "2026-12-18T14:18:12Z",
     "last_verified": "December 16, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
