@@ -8,7 +8,7 @@
   "delta_model_y_1d": 0,
   "delta_model_y_1w": 0,
   "delta_basis": "Vergleich mit dem Stand am Ende des UTC-Vortags bzw. vor 7 UTC-Tagen (letzter bekannter Wert an oder vor dem Stichtag). delta_total_* nutzt dieselbe Texas-Reihe wie die Linie in states.json.",
-  "last_updated": "2026-12-17T13:19:14Z",
+  "last_updated": "2026-12-18T02:27:02Z",
   "source_url": "https://txmccs.txdmv.gov/api/TruckStop/companies/81edcff1-8a6e-4ed0-be1f-60668515e223/automated-motor-vehicles",
   "source_name": "Texas DMV (TxMCCS)",
   "tesla_registered_tx": 2295,
@@ -236,6 +236,12 @@
     },
     {
       "date": "2026-12-17",
+      "registered_total": 1561,
+      "tesla_total": 2295,
+      "model_y": 734
+    },
+    {
+      "date": "2026-12-18",
       "registered_total": 1561,
       "tesla_total": 2295,
       "model_y": 734
