@@ -1,12 +1,12 @@
 {
-  "hash": "fc2eb4be21e3951179cf552d4b4811fe41d3605b76ec908ad82efcce08f919b9",
-  "source_last_updated": "2026-12-09",
-  "fetched_at": "2026-12-18T14:18:12Z",
+  "hash": "499ae8933b5e37d8c5a932b396bd3e16751e76b4357beba90fac6a7cd2ce3f35",
+  "source_last_updated": "2026-12-21",
+  "fetched_at": "2026-12-21T17:07:20Z",
   "last_heartbeat": "2026-12-18T14:18:12Z",
   "fetch_errors": 0,
   "quelle_kaputt_sent": false,
   "eu_approved": false,
-  "next_milestone": "EU-Abstimmung im Technischen Ausschuss Kraftfahrzeuge (TCMV) – Sitzung am 15. Dezember 2026, laut Tagesordnungsentwurf „mit möglicher Abstimmung“ (nicht sicher)",
+  "next_milestone": "Formelle Annahme des Durchführungsbeschlusses durch die EU-Kommission – laut Kommissionssprecher im Januar 2027; danach EU-Typgenehmigung durch die RDW und Rollout durch Tesla",
   "countries": [
     {
       "iso": "AT",
@@ -199,8 +199,8 @@
     }
   ],
   "world": {
-    "hash": "8bc64ac9106200a265fb31ad33a54035067d1394e146538c7030d078faed0c1a",
-    "fetched_at": "2026-12-20T13:41:36Z",
+    "hash": "03ad4b204b4d89d1db25eb84ea0826d27f538f6b0d52ca7245dec855cb0dee42",
+    "fetched_at": "2026-12-21T17:07:21Z",
     "last_verified": "December 16, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
@@ -233,8 +233,8 @@
         "iso": "CH",
         "name": "Switzerland",
         "status": "non_eu",
-        "date": null,
-        "source_url": "https://www.teslers.it/16106/fsd-svizzera-tesla-assisted-driving-richiesta-ustra",
+        "date": "2026-12-21",
+        "source_url": "https://x.com/teslaeurope/status/2134954543490425252",
         "origin": "slashrsm/weneedfsd_eu"
       },
       {
@@ -330,7 +330,7 @@
       "source": "slashrsm/weneedfsd_eu",
       "fetch_errors": 0,
       "quelle_kaputt_sent": false,
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-21"
     }
   }
 }
