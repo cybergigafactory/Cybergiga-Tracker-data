@@ -199,8 +199,8 @@
     }
   ],
   "world": {
-    "hash": "03ad4b204b4d89d1db25eb84ea0826d27f538f6b0d52ca7245dec855cb0dee42",
-    "fetched_at": "2026-12-21T17:07:21Z",
+    "hash": "4fe618c5bdb34d083b8e94847c20ffe6be425bb6059c28ec96cb5538ba2ad012",
+    "fetched_at": "2026-12-22T15:15:32Z",
     "last_verified": "December 16, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
@@ -234,7 +234,7 @@
         "name": "Switzerland",
         "status": "non_eu",
         "date": "2026-12-21",
-        "source_url": "https://x.com/teslaeurope/status/2134954543490425252",
+        "source_url": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz",
         "origin": "slashrsm/weneedfsd_eu"
       },
       {
@@ -330,7 +330,7 @@
       "source": "slashrsm/weneedfsd_eu",
       "fetch_errors": 0,
       "quelle_kaputt_sent": false,
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-22"
     }
   }
 }
