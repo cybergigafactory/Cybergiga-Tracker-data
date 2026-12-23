@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "last_updated": "2026-11-22T21:40:00Z",
+  "last_updated": "2026-12-23T10:45:50Z",
   "title": "TAD/FSD",
   "countries": [
     {
@@ -715,14 +715,15 @@
       "name_de": "Deutschland",
       "name_en": "Germany",
       "region": "europe",
-      "status": "none",
-      "date": null,
-      "legal_de": "Das Bundesministerium für Verkehr schreibt am 6. Oktober 2026, dass das Genehmigungsverfahren für das Tesla-Fahrerassistenzsystem auf europäischer Ebene läuft. Eine nationale Freigabe in Deutschland liegt danach nicht vor. Minister Bilger setzt sich für eine zeitnahe EU-Genehmigung ein. Der Fahrer bliebe auch dann verantwortlich.",
-      "legal_en": "The German Federal Ministry of Transport stated on 6 October 2026 that the approval procedure for Tesla's driver assistance system is underway at European level. There is no national approval in Germany on that basis. Minister Bilger is advocating a timely EU approval. The driver would remain responsible.",
-      "source_url": "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Digitalisierung-der-Mobilitaet/aktueller-stand-tesla-assistenzsysteme.html",
-      "source_name": "BMV, 06.10.2026",
-      "notes_de": "Keine belegte nationale Freigabe. Das ist keine Ankündigung mit festem Inkrafttreten.",
-      "notes_en": "No documented national approval. This is not an announcement with a fixed entry-into-force date."
+      "status": "approved",
+      "date": "2026-12-22",
+      "legal_de": "Seit dem 22. Dezember 2026 ist Tesla Assisted Driving (TAD) in Deutschland genehmigt. Das Bundesministerium für Verkehr (BMV) erkennt die niederländische RDW-Typgenehmigung (Art. 39 Abs. 4 VO (EU) 2018/858) national für Deutschland an. Der Fahrer bleibt jederzeit verantwortlich und muss das System aktiv überwachen.",
+      "legal_en": "Tesla Assisted Driving (TAD) has been approved in Germany since 22 December 2026. The Federal Ministry of Transport (BMV) nationally recognised the Dutch RDW type approval (Art. 39(4) Regulation (EU) 2018/858) for Germany. The driver remains responsible at all times and must actively supervise the system.",
+      "source_url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html",
+      "source_name": "BMV Pressemitteilung 118/2026, Update 22.12.2026",
+      "notes_de": "13. EU-Staat mit Freigabe. Stufenweise Freischaltung per Software-Update ab 22.12.2026 (AI4/HW4 erforderlich, Speed Offset auf max. 10 % begrenzt).",
+      "notes_en": "13th EU member state to approve. Gradual rollout via software update starting 22 December 2026 (AI4/HW4 required, speed offset capped at 10%).",
+      "date_precision": "day"
     },
     {
       "iso2": "GH",
@@ -1841,12 +1842,15 @@
       "name_de": "Schweiz",
       "name_en": "Switzerland",
       "region": "europe",
-      "status": "none",
-      "date": null,
-      "legal_de": null,
-      "legal_en": null,
-      "source_url": null,
-      "source_name": null
+      "status": "approved",
+      "date": "2026-12-21",
+      "legal_de": "Das Bundesamt für Strassen (ASTRA) hat das Gesuch für Tesla Assisted Driving in der Schweiz bewilligt, wie ASTRA-Mediensprecher Thomas Rohrbach am 21. Dezember 2026 gegenüber Keystone-SDA bestätigte. Die fahrende Person bleibt verantwortlich und muss das System permanent aktiv überwachen; ein vollautonomer Betrieb ist nicht zulässig.",
+      "legal_en": "Switzerland's Federal Roads Office (ASTRA) approved Tesla's application for Tesla Assisted Driving, as ASTRA spokesperson Thomas Rohrbach confirmed to Keystone-SDA on 21 December 2026. The driver remains responsible and must actively supervise the system at all times; fully autonomous operation is not permitted.",
+      "source_url": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz",
+      "source_name": "SRF / Keystone-SDA, 21.12.2026",
+      "notes_de": "Freischaltung laut SRF in Kürze per Software-Update, Abo 99 Franken pro Monat.",
+      "notes_en": "Rollout via software update expected shortly according to SRF; subscription 99 CHF per month.",
+      "date_precision": "day"
     },
     {
       "iso2": "SY",
