@@ -1,0 +1,19 @@
+{
+  "note": "Offizieller Tesla-Zähler (FSD Supervised, ohne China). Pflege: R2-D2 montags im Wochenlauf. Live-Zähler: miles_base + miles_per_hour * Stunden seit fetched_at, nie unter miles_base.",
+  "source_name": "Tesla FSD (Supervised) Vehicle Safety Report",
+  "source_url": "https://www.tesla.com/fsd/safety",
+  "excludes": "China",
+  "fetched_at": "2026-12-23T20:01:53Z",
+  "miles_base": 19313667797,
+  "km_base": 31082335387,
+  "city_miles_base": 7702382307,
+  "city_km_base": 12395782751,
+  "km_factor": 1.609344,
+  "miles_per_hour": 1959657,
+  "city_miles_per_hour": 801677,
+  "previous": {
+    "miles": 19313287678,
+    "city_miles": 7702226804,
+    "fetched_at": "2026-12-23T19:50:15Z"
+  }
+}
