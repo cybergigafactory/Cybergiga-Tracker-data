@@ -174,6 +174,10 @@ def build_states(
             "source_page": "https://www.robotaxistats.com/sources/tx-dmv/",
         },
         "states": states,
+        # Variante A (23.12.2026): optional, abwärtskompatibel
+        "cities": manual.get("cities") or [],
+        "cities_legend": manual.get("cities_legend") or {},
+        "cities_as_of": manual.get("cities_as_of"),
     }
 
 

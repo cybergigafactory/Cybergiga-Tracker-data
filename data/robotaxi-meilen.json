@@ -1,0 +1,63 @@
+{
+  "note": "Offizieller Tesla-Zähler. Pflege: R2-D2 montags im Wochenlauf. miles_per_hour = Differenz zum vorigen Abruf durch Stunden. Live-Zähler: miles_base + miles_per_hour * Stunden seit fetched_at, nie unter miles_base.",
+  "source_name": "Tesla Robotaxi Safety Report",
+  "source_url": "https://www.tesla.com/robotaxi/safety",
+  "fetched_at": "2026-12-23T10:45:51Z",
+  "miles_base": 17492799,
+  "km_base": 28151931,
+  "km_factor": 1.609344,
+  "miles_per_hour": 14131,
+  "previous": {
+    "miles": 16826087,
+    "fetched_at": "2026-12-21T11:35:00Z"
+  },
+  "cities": [
+    {
+      "name": "Austin, TX",
+      "state": "TX",
+      "miles": 2118015,
+      "km": 3408615,
+      "status": "unsupervised live"
+    },
+    {
+      "name": "Dallas, TX",
+      "state": "TX",
+      "miles": 608130,
+      "km": 978690,
+      "status": "unsupervised live"
+    },
+    {
+      "name": "Houston, TX",
+      "state": "TX",
+      "miles": 225964,
+      "km": 363654,
+      "status": "unsupervised live"
+    },
+    {
+      "name": "Miami, FL",
+      "state": "FL",
+      "miles": 46262,
+      "km": 74451,
+      "status": "unsupervised live"
+    },
+    {
+      "name": "Orlando, FL",
+      "state": "FL",
+      "miles": 61053,
+      "km": 98255,
+      "status": "unsupervised live"
+    },
+    {
+      "name": "Tampa, FL",
+      "state": "FL",
+      "miles": 53117,
+      "km": 85484,
+      "status": "unsupervised live"
+    }
+  ],
+  "coming_soon": [
+    "Las Vegas, NV",
+    "Jacksonville, FL",
+    "Phoenix, AZ"
+  ]
+}

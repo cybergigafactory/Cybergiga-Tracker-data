@@ -755,5 +755,71 @@
       "note": "Kein Live-Betrieb. Prüfung am 11.11.2026: tesla.com/robotaxi und @robotaxi (21.10.2026) führen Las Vegas als coming soon. Ein Permit oder eine Obergrenze ist keine aktuelle Flottenzahl. robotaxistats: keine Flottenzahl für Nevada. Deshalb keine Linie.",
       "series": []
     }
-  ]
+  ],
+  "cities": [
+    {
+      "name": "Austin",
+      "state": "TX",
+      "status": "unsupervised live"
+    },
+    {
+      "name": "Dallas",
+      "state": "TX",
+      "status": "unsupervised live"
+    },
+    {
+      "name": "Houston",
+      "state": "TX",
+      "status": "unsupervised live"
+    },
+    {
+      "name": "Miami",
+      "state": "FL",
+      "status": "unsupervised live",
+      "fleet": null,
+      "fleet_note": "kein amtliches Register"
+    },
+    {
+      "name": "Orlando",
+      "state": "FL",
+      "status": "unsupervised live",
+      "fleet": null,
+      "fleet_note": "kein amtliches Register"
+    },
+    {
+      "name": "Tampa",
+      "state": "FL",
+      "status": "unsupervised live",
+      "fleet": null,
+      "fleet_note": "kein amtliches Register"
+    },
+    {
+      "name": "Bay Area",
+      "state": "CA",
+      "status": "safety driver",
+      "fleet_note": "CA DMV: nur Testing with a Driver"
+    },
+    {
+      "name": "Las Vegas",
+      "state": "NV",
+      "status": "announced",
+      "fleet_note": "Permit anfangs max. 10 Fahrzeuge"
+    },
+    {
+      "name": "Phoenix",
+      "state": "AZ",
+      "status": "announced"
+    },
+    {
+      "name": "Jacksonville",
+      "state": "FL",
+      "status": "announced"
+    }
+  ],
+  "cities_legend": {
+    "unsupervised live": "grün",
+    "safety driver": "türkis",
+    "announced": "grau gestrichelt"
+  },
+  "cities_as_of": "2026-12-23"
 }
