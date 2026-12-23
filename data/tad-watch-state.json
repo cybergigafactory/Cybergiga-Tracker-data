@@ -1,7 +1,7 @@
 {
-  "hash": "499ae8933b5e37d8c5a932b396bd3e16751e76b4357beba90fac6a7cd2ce3f35",
-  "source_last_updated": "2026-12-21",
-  "fetched_at": "2026-12-21T17:07:20Z",
+  "hash": "315d893ef2df42aeff57845d4825c4b301c18f935eec240be95003dcab127666",
+  "source_last_updated": "2026-12-22",
+  "fetched_at": "2026-12-23T15:07:07Z",
   "last_heartbeat": "2026-12-18T14:18:12Z",
   "fetch_errors": 0,
   "quelle_kaputt_sent": false,
@@ -46,8 +46,8 @@
     {
       "iso": "DE",
       "name": "Deutschland",
-      "status": "review",
-      "date": "2026-10-06",
+      "status": "approved",
+      "date": "2026-12-22",
       "source_url": "https://www.bmv.de/SharedDocs/DE/Artikel/StV/Digitalisierung-der-Mobilitaet/aktueller-stand-tesla-assistenzsysteme.html"
     },
     {
@@ -199,9 +199,9 @@
     }
   ],
   "world": {
-    "hash": "4fe618c5bdb34d083b8e94847c20ffe6be425bb6059c28ec96cb5538ba2ad012",
-    "fetched_at": "2026-12-22T15:15:32Z",
-    "last_verified": "December 16, 2026",
+    "hash": "a4cfdaa930d736753b2087e891fcd7c0b50180858f3d73e445f6820ccc78454a",
+    "fetched_at": "2026-12-23T15:07:08Z",
+    "last_verified": "December 22, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
     "countries": [
@@ -232,10 +232,10 @@
       {
         "iso": "CH",
         "name": "Switzerland",
-        "status": "non_eu",
+        "status": "approved",
         "date": "2026-12-21",
-        "source_url": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz",
-        "origin": "slashrsm/weneedfsd_eu"
+        "source_url": "https://www.swissinfo.ch/ger/tesla-erh%C3%A4lt-schweizer-zulassung-f%C3%BCr-fahrassistenten/92578316",
+        "origin": "fsdmap.strics.at"
       },
       {
         "iso": "CL",
