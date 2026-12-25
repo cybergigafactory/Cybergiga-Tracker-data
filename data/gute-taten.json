@@ -1,0 +1,465 @@
+{
+  "titel": "Gebaut, um zu helfen",
+  "untertitel": "Die Chronik der guten Taten von Elon Musk und seinen Firmen",
+  "stand": "2026-12-25",
+  "hinweis": "Lokaler Entwurf von Jarvis, nicht live. Texte sind Entwürfe und vor Veröffentlichung redaktionell durch Seldon zu prüfen.",
+  "eintraege": [
+    {
+      "id": "tat-tau-solar-mikronetz",
+      "datum": "2016-11",
+      "datum_genau": "2016-11-22",
+      "firma": "Tesla",
+      "titel": "Solarstrom für die Insel Ta'u",
+      "kurz": "Die Insel Ta'u in Amerikanisch-Samoa mit rund 600 Einwohnern bezog ihren Strom bisher komplett aus Dieselgeneratoren. Im November 2016 ging ein Mikronetz aus 5.328 Solarmodulen mit 1,4 Megawatt und 60 Tesla Powerpacks mit 6 Megawattstunden Speicher in Betrieb. Es kann nahezu den gesamten Strombedarf der Insel decken und speichert genug Energie für drei Tage ohne Sonne.",
+      "lang": "Ta'u gehört zu Amerikanisch-Samoa und liegt mehr als 4.000 Meilen von der Westküste der USA entfernt. Weil Diesel per Schiff kam, musste die Insel den Strom zeitweise rationieren, wenn Lieferungen ausblieben. SolarCity, das Tesla am 21. November 2016 übernahm, baute dort innerhalb eines Jahres ein Mikronetz mit 1,4 Megawatt Solarleistung aus 5.328 Modulen und 60 Tesla Powerpacks mit zusammen 6 Megawattstunden Speicherkapazität. Nach Angaben von SolarCity deckt das System nahezu 100 Prozent des Strombedarfs der Insel und kann sie drei Tage lang allein aus gespeicherter Solarenergie versorgen; zum vollen Aufladen reichen etwa sieben Sonnenstunden. Finanziert wurde das Projekt von der American Samoa Economic Development Authority, der US-Umweltbehörde EPA und dem US-Innenministerium.",
+      "quellen": [
+        {
+          "label": "SolarCity Blog: Island in the Sun (22.11.2016, Archiv)",
+          "url": "https://web.archive.org/web/20161127163021/http://blog.solarcity.com/island-in-the-sun/"
+        },
+        {
+          "label": "Business Insider, 22.11.2016",
+          "url": "https://www.businessinsider.com/tesla-powers-tau-in-american-samoa-with-solar-powerpack-2016-11"
+        },
+        {
+          "label": "TechCrunch, 22.11.2016",
+          "url": "https://techcrunch.com/2016/11/22/tesla-and-solarcity-made-this-whole-island-solar-powered-in-under-a-year/"
+        }
+      ],
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-puerto-rico-kinderkrankenhaus",
+      "datum": "2017-10",
+      "datum_genau": "2017-10-24",
+      "firma": "Tesla",
+      "titel": "Solarstrom für ein Kinderkrankenhaus in Puerto Rico",
+      "kurz": "Nach Hurrikan Maria lag Puerto Rico wochenlang weitgehend ohne Strom. Am 24. Oktober 2017 meldete Tesla, dass am Hospital del Niño eine Anlage aus Solarmodulen und Powerpack-Speichern in Betrieb geht. Sie versorgt das Kinderkrankenhaus auch dann, wenn das öffentliche Netz ausfällt. Tesla bezeichnete sie als erstes von mehreren Solar- und Speicherprojekten auf der Insel.",
+      "lang": "Hurrikan Maria hatte im September 2017 das Stromnetz von Puerto Rico weitgehend zerstört. Nach einem Austausch mit Gouverneur Ricardo Rosselló begann Tesla, Solar- und Speicheranlagen auf der Insel zu errichten. Am 24. Oktober 2017 zeigte Tesla die Anlage am Hospital del Niño, einem Kinderkrankenhaus, die aus Solarzellen und Powerpack-Gewerbespeichern besteht und das Haus rund um die Uhr mit Strom versorgen kann. Tesla schrieb dazu auf Twitter, dies sei das erste von vielen Solar- und Speicherprojekten, die ans Netz gehen. Parallel lieferte Tesla Powerwall-Heimspeicher auf die Insel.",
+      "quellen": [
+        {
+          "label": "TechCrunch, 24.10.2017",
+          "url": "https://techcrunch.com/2017/10/24/tesla-makes-quick-work-of-puerto-rico-hospital-solar-power-relief-project/"
+        },
+        {
+          "label": "Tesla auf X, 24.10.2017",
+          "url": "https://x.com/Tesla/status/922840234143952899"
+        }
+      ],
+      "x_post_url": "https://x.com/Tesla/status/922840234143952899",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-flint-wasserfilter-schulen",
+      "datum": "2018-10",
+      "datum_genau": "2018-10-05",
+      "firma": "Musk Foundation",
+      "titel": "Wasserfilter für alle Schulen in Flint",
+      "kurz": "Vier Jahre nach Beginn der Wasserkrise in Flint kündigte die Stadt am 5. Oktober 2018 an, dass die Flint Community Schools neue UV-Wasserfiltersysteme für die Trinkbrunnen in allen Schulgebäuden einbauen. Möglich machte das eine Spende von 480.350 US-Dollar von Elon Musk und der Musk Foundation. So sollten Schülerinnen und Schüler wieder sauberes Wasser aus den Brunnen ihrer Schule trinken können.",
+      "lang": "Seit 2014 war das Trinkwasser in Flint, Michigan, mit Blei belastet. Am 5. Oktober 2018 teilte die Stadt Flint mit, dass die Flint Community Schools dank einer Spende von 480.350 US-Dollar von Elon Musk und der Musk Foundation neue UV-Wasserfiltrationssysteme für die Trinkbrunnen in sämtlichen Schulgebäuden installieren werden. An der Planung waren neben dem Schulbezirk auch das Büro der Bürgermeisterin, ein wissenschaftlicher Fachbeirat und Partner aus der United Methodist Church beteiligt. Die Anlagen und die Filtertechnik lieferten die Firmen Murdock und Gray Matter. Schulsuperintendent Derrick Lopez sagte, die Systeme seien wichtig, damit die Schüler wieder Zugang zu sicherem, sauberem Wasser aus den Trinkbrunnen ihrer Schule haben.",
+      "quellen": [
+        {
+          "label": "City of Flint, Pressemitteilung 05.10.2018",
+          "url": "https://www.cityofflint.com/flint-community-schools-receives-a-large-donation-from-the-musk-foundation-for-new-water-filtration-systems/"
+        }
+      ],
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-beatmungsgeraete-krankenhaeuser",
+      "datum": "2020-03",
+      "datum_genau": "2020-03-31",
+      "firma": "Tesla",
+      "titel": "Beatmungsgeräte kostenlos an Krankenhäuser",
+      "kurz": "Zu Beginn der Corona-Pandemie fehlten vielen Krankenhäusern Beatmungsgeräte. Am 31. März 2020 teilte Elon Musk mit, dass Tesla überzählige, von der FDA zugelassene Beatmungsgeräte hat und sie über das eigene Logistiknetz kostenlos an Krankenhäuser liefert. Gerät und Versand sollten gratis sein, Bedingung war, dass die Geräte sofort für Patienten gebraucht werden und nicht eingelagert werden.",
+      "lang": "Im März 2020 meldeten Krankenhäuser in den USA einen steigenden Bedarf an Beatmungsgeräten für schwer erkrankte Covid-19-Patienten. Bereits Anfang des Monats hatten das chinesische Tesla-Team und Musk nach Berichten von Electrek 1.000 Beatmungsgeräte aus China beschafft und an Krankenhäuser in Kalifornien geliefert. Am 31. März 2020 schrieb Musk, Tesla habe zusätzliche FDA-zugelassene Beatmungsgeräte und werde sie innerhalb der Tesla-Lieferregionen weltweit an Krankenhäuser verschicken, wobei Gerät und Versand kostenlos seien. Einzige Bedingung: Die Geräte müssten sofort für Patienten benötigt werden und dürften nicht in einem Lager eingelagert werden. Tesla nutzte dafür sein bestehendes Logistiknetz.",
+      "quellen": [
+        {
+          "label": "Electrek, 31.03.2020",
+          "url": "https://electrek.co/2020/03/31/tesla-logistic-network-deliver-ventilators-hospitals-free/"
+        }
+      ],
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-khan-academy-spende",
+      "datum": "2021-01",
+      "datum_genau": "2021-01-17",
+      "firma": "Musk Foundation",
+      "titel": "5 Millionen Dollar für die Khan Academy",
+      "kurz": "Im Januar 2021 spendete Elon Musk über die Musk Foundation 5 Millionen US-Dollar an die Khan Academy, die kostenlose Lernvideos und Übungen für Schülerinnen und Schüler weltweit anbietet. Gründer Salman Khan bedankte sich in einem YouTube-Video und sagte, solche Unterstützung helfe, eine Institution für mehrere Generationen aufzubauen.",
+      "lang": "Die Khan Academy wurde 2008 gegründet und stellt kostenlose Lerninhalte online bereit. Nach Angaben von CNN hatte sie im Januar 2021 über 120 Millionen registrierte Nutzer, bis zu 30 Millionen Schüler nutzten die Plattform monatlich. Am 17. Januar 2021 berichtete CNN, dass Elon Musk der Organisation über seine Musk Foundation 5 Millionen US-Dollar gespendet hatte. Salman Khan bedankte sich dafür in einem YouTube-Video. Die Musk Foundation fördert laut CNN Forschung zu erneuerbaren Energien, bemannter Raumfahrt, Kinderheilkunde sowie Wissenschaft und Technik.",
+      "quellen": [
+        {
+          "label": "CNN, 17.01.2021",
+          "url": "https://www.cnn.com/2021/01/17/us/elon-musk-khan-academy-5-million-donation-trnd"
+        }
+      ],
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-xprize-carbon-removal",
+      "datum": "2021-02",
+      "datum_genau": "2021-02-08",
+      "firma": "Musk Foundation",
+      "titel": "100 Millionen Dollar für den XPRIZE Carbon Removal",
+      "kurz": "Am 8. Februar 2021 kündigte die XPRIZE Foundation den mit 100 Millionen US-Dollar dotierten XPRIZE Carbon Removal an, finanziert von Elon Musk und der Musk Foundation. Der vierjährige Wettbewerb sollte Teams weltweit dazu bringen, Verfahren zu bauen, die CO2 aus Luft oder Ozeanen holen und dauerhaft speichern. Es war damals der höchstdotierte Anreizpreis der Geschichte.",
+      "lang": "XPRIZE organisiert Wettbewerbe, bei denen Preisgelder für das Lösen großer technischer Aufgaben ausgelobt werden. Am 8. Februar 2021 stellte die Stiftung den XPRIZE Carbon Removal vor, gesponsert von Elon Musk und der Musk Foundation. Gesucht waren Lösungen, die Kohlendioxid direkt aus der Atmosphäre oder den Ozeanen entfernen und dauerhaft umweltverträglich speichern. Zum Gewinnen mussten Teams ein geprüftes Modell vorführen, das mindestens eine Tonne CO2 pro Tag entfernt, und zeigen, dass es sich wirtschaftlich auf Milliarden Tonnen skalieren lässt. Die Anmeldung begann am Earth Day, dem 22. April 2021, der Wettbewerb lief vier Jahre bis 2025.",
+      "quellen": [
+        {
+          "label": "XPRIZE, Pressemitteilung 08.02.2021",
+          "url": "https://www.xprize.org/news/100m-xprize-for-carbon-removal-funded-by-elon-musk-to-fight-climate-change"
+        }
+      ],
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-starlink-tonga",
+      "datum": "2022-02",
+      "datum_genau": "2022-02-15",
+      "firma": "Starlink",
+      "titel": "Starlink für Tonga nach Vulkanausbruch und Tsunami",
+      "kurz": "Nach dem Ausbruch des Unterseevulkans Hunga Tonga im Januar 2022 war Tongas einziges Unterseekabel zerstört. Am 15. Februar 2022 übergab SpaceX der Regierung von Tonga 50 Starlink-Terminals als Spende. Sie sollten an wichtigen Standorten im ganzen Land eingesetzt werden, vor allem für die Katastrophenhilfe, und die abgelegeneren Inseln wieder mit dem Internet verbinden.",
+      "lang": "Der Ausbruch des Hunga Tonga am 15. Januar 2022 und der folgende Tsunami beschädigten das Unterseekabel, das Tonga mit dem Internet verband. Das Kommunikationsministerium von Tonga (MEIDECC) berichtete, dass SpaceX und Starlink der Regierung am 15. Februar 2022 50 Terminals gespendet haben. Ministeriumschef Paula Ma'u dankte im Namen von Premierminister und Regierung und kündigte an, die Terminals an strategischen Orten im ganzen Land aufzustellen, besonders für die Katastrophenhilfe. Techniker von SpaceX und der Regierung richteten die Geräte ein. Laut Business Insider war das internationale Kabel am 22. Februar 2022 repariert, die äußeren Inseln blieben aber zunächst ohne Verbindung. Ein Lagebericht des Emergency Telecommunications Cluster der UN vom 25. Februar 2022 bestätigt, dass die Verteilung der 50 Terminals begonnen hatte.",
+      "quellen": [
+        {
+          "label": "Regierung Tonga, MEIDECC, 17.02.2022 (Archiv)",
+          "url": "https://web.archive.org/web/20260219085624/http://communications.gov.to/index.php/blog-show/98-restoration-of-internet-connectivity-in-tonga-by-starx-starlink-company"
+        },
+        {
+          "label": "Business Insider, 23.02.2022",
+          "url": "https://www.businessinsider.com/tonga-replaced-56-miles-undersea-internet-cable-musk-donates-starlink-2022-2"
+        },
+        {
+          "label": "ETC Tonga SitRep Nr. 6, 25.02.2022 (PDF)",
+          "url": "https://reliefweb.int/attachments/4855b4e7-e17d-368f-8b04-5ba90f80d04a/ETC%20Tonga%20SitRep%206_25%20February%202022.pdf"
+        }
+      ],
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-starlink-ukraine-erste-lieferung",
+      "datum": "2022-02",
+      "datum_genau": "2022-02-28",
+      "firma": "Starlink",
+      "titel": "Erste Starlink-Terminals erreichen die Ukraine",
+      "kurz": "Am 26. Februar 2022 bat der ukrainische Vizepremierminister Mychajlo Fedorow Elon Musk auf Twitter, der Ukraine Starlink-Stationen bereitzustellen. Musk antwortete, der Dienst sei im Land aktiviert und Terminals seien unterwegs. Am 28. Februar 2022 meldete Fedorow, dass die ersten Terminals angekommen sind, zwei Tage nach seiner Bitte.",
+      "lang": "Nach Beginn des russischen Angriffs auf die Ukraine am 24. Februar 2022 gab es Sorgen um die Internetverbindungen des Landes. Am 26. Februar 2022 wandte sich Mychajlo Fedorow, Vizepremierminister und Minister für digitale Transformation, öffentlich auf Twitter an Elon Musk und bat um Starlink-Stationen. Musk antwortete, Starlink sei für die Ukraine aktiviert und weitere Terminals seien auf dem Weg. Am 28. Februar 2022 veröffentlichte Fedorow ein Bild eines Lastwagens mit Starlink-Terminals und schrieb, Starlink sei da. Musk antwortete ihm: \"You are most welcome.\" The Verge berichtete am selben Tag über die Ankunft.",
+      "quellen": [
+        {
+          "label": "The Verge, 28.02.2022",
+          "url": "https://www.theverge.com/2022/2/28/22955339/elon-musk-spacex-starlink-ukraine-user-terminals-russia-invasion"
+        },
+        {
+          "label": "Fedorow auf X, Bitte vom 26.02.2022",
+          "url": "https://x.com/FedorovMykhailo/status/1497543633293266944"
+        },
+        {
+          "label": "Fedorow auf X, Ankunft am 28.02.2022",
+          "url": "https://x.com/FedorovMykhailo/status/1498392515262746630"
+        }
+      ],
+      "x_post_url": "https://x.com/FedorovMykhailo/status/1498392515262746630",
+      "thema_hinweis": "ukraine",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-tesla-powerwall-ukraine",
+      "datum": "2022-03",
+      "datum_genau": "2022-03-07",
+      "firma": "Tesla",
+      "titel": "Tesla-Powerwalls für den Betrieb von Starlink in der Ukraine",
+      "kurz": "Anfang März 2022 schickte Tesla Powerwall-Speicher in die Ukraine, damit Starlink-Geräte auch dort laufen konnten, wo der Strom ausgefallen war. Laut einer internen Tesla-Mail vom 7. März 2022 stellte das Energieteam die Speicher bereit. Zertifizierte Installateure spendeten Wechselrichter, Kabel entstanden teils aus Restmaterial der Gigafactory Berlin.",
+      "lang": "Wo Stromleitungen beschädigt waren, brauchten Starlink-Terminals eine eigene Stromversorgung. In einer internen E-Mail an Tesla-Beschäftigte in Europa vom 7. März 2022, über die Electrek und CleanTechnica berichteten, heißt es, das Tesla-Energieteam habe die Starlink-Lieferung mit einer Flotte von Powerwalls ergänzt. Das System umfasste PV-Wechselrichter, die zertifizierte Installateure gespendet hatten, vorgefertigte DC-Kabel von einem Supercharger-Installationspartner und AC-Kabel aus Restmaterial der Gigafactory Berlin. Mehr als 40 Beschäftigte bauten die Systeme zusammen. Am 9. März 2022 schrieb Elon Musk, mit der zweiten Starlink-Lieferung seien auch Adapter für Zigarettenanzünder, Solar- und Batteriepakete sowie Generatoren für Orte ohne Strom geschickt worden.",
+      "quellen": [
+        {
+          "label": "Electrek, 09.03.2022",
+          "url": "https://electrek.co/2022/03/09/tesla-sends-powerwalls-ukraine-expands-free-supercharging-and-gives-3-months-pay-employees-going-back-fight/"
+        },
+        {
+          "label": "CleanTechnica, 10.03.2022",
+          "url": "https://cleantechnica.com/2022/03/10/tesla-goes-above-beyond-to-support-its-ukrainian-employees/"
+        },
+        {
+          "label": "InsideEVs, 10.03.2022",
+          "url": "https://insideevs.com/news/572653/tesla-powerwalls-starlink-terminals-ukraine/"
+        }
+      ],
+      "x_post_url": "https://x.com/elonmusk/status/1501676656867614720",
+      "thema_hinweis": "ukraine",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-tesla-supercharger-nachbarlaender",
+      "datum": "2022-03",
+      "datum_genau": "2022-03-09",
+      "firma": "Tesla",
+      "titel": "Kostenloses Supercharging in Polen und der Slowakei",
+      "kurz": "Ende Februar 2022 hatte Tesla einzelne Supercharger nahe der ukrainischen Grenze in Polen, der Slowakei und Ungarn kostenlos freigeschaltet, auch für Fahrzeuge anderer Marken. Am 9. März 2022 weitete Tesla das Angebot auf alle Supercharger in Polen und der Slowakei aus. So sollten Menschen, die das Land verließen, ohne Ladekosten weiterreisen können.",
+      "lang": "Tesla betreibt in der Ukraine selbst keine Supercharger. Am 28. Februar 2022 berichtete Electrek über eine E-Mail von Tesla an lokale Fahrzeughalter: Ab diesem Montag war das Laden an den Stationen Trzebownisko in Polen, Košice in der Slowakei sowie Miskolc und Debrecen in Ungarn vorübergehend kostenlos, für Tesla und andere Elektroautos. Es war das erste Mal, dass Tesla kostenloses Laden auch für fremde Marken freigab. Am 9. März 2022 meldete Electrek die Ausweitung: Ab diesem Tag war das Laden an allen Superchargern in Polen und der Slowakei kostenlos. In der Ukraine gab es damals nach Tesla-Angaben rund 5.000 Tesla-Fahrer, die ihre Autos selbst importiert hatten.",
+      "quellen": [
+        {
+          "label": "Electrek, 09.03.2022 (Ausweitung)",
+          "url": "https://electrek.co/2022/03/09/tesla-sends-powerwalls-ukraine-expands-free-supercharging-and-gives-3-months-pay-employees-going-back-fight/"
+        },
+        {
+          "label": "Electrek, 28.02.2022 (Start an Grenzstationen)",
+          "url": "https://electrek.co/2022/02/28/tesla-offers-free-supercharging-around-ukraine-people-fleeing-country/"
+        }
+      ],
+      "x_post_url": "",
+      "thema_hinweis": "ukraine",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-tesla-ukrainische-mitarbeiter",
+      "datum": "2022-03",
+      "datum_genau": "2022-03-07",
+      "firma": "Tesla",
+      "titel": "Tesla zahlt ukrainischen Mitarbeitern weiter Gehalt",
+      "kurz": "In einer E-Mail vom 7. März 2022 teilte Tesla seinen Beschäftigten in Europa, Nahost und Afrika mit, dass ukrainische Mitarbeiter, die als Reservisten in ihr Land zurückgerufen werden, ihren Arbeitsplatz und ihr Gehalt für drei Monate behalten. Danach wollte Tesla die Lage neu bewerten. Über die E-Mail berichteten CNBC und anschließend Electrek am 9. März 2022.",
+      "lang": "Die interne E-Mail vom 7. März 2022 stammte von Axel Tangen, Teslas Direktor für Nordeuropa, im Auftrag der Personalchefin für die Region EMEA, Mariam Khalifa, und des Senior Directors Tesla EMEA, Joe Ward. Darin heißt es, Tesla werde für ukrainische Staatsangehörige unter den Beschäftigten, die als Reservisten zum Dienst zurückgerufen werden, Beschäftigung und Gehalt für drei Monate aufrechterhalten und die Lage danach bei Bedarf neu prüfen. Außerdem beschrieb die Mail weitere Hilfsmaßnahmen, darunter die kostenlosen Supercharger und die Unterstützung für den Starlink-Einsatz. Laut Electrek war zunächst unklar, ob die Gehaltszusage auch für Beschäftigte in Nordamerika und anderen Regionen galt.",
+      "quellen": [
+        {
+          "label": "Electrek, 09.03.2022",
+          "url": "https://electrek.co/2022/03/09/tesla-sends-powerwalls-ukraine-expands-free-supercharging-and-gives-3-months-pay-employees-going-back-fight/"
+        },
+        {
+          "label": "CleanTechnica, 10.03.2022",
+          "url": "https://cleantechnica.com/2022/03/10/tesla-goes-above-beyond-to-support-its-ukrainian-employees/"
+        }
+      ],
+      "x_post_url": "",
+      "thema_hinweis": "ukraine",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-starlink-ukraine-zweite-lieferung",
+      "datum": "2022-03",
+      "datum_genau": "2022-03-09",
+      "firma": "Starlink",
+      "titel": "Zweite Lieferung Starlink-Terminals für die Ukraine",
+      "kurz": "Am 9. März 2022 meldete Mychajlo Fedorow, dass die zweite Lieferung Starlink-Stationen in der Ukraine angekommen ist. Auf dem Foto war ein Lastwagen mit mindestens 28 Terminals zu sehen. Elon Musk antwortete, zusätzlich seien Adapter für Zigarettenanzünder, Solar- und Batteriepakete sowie Generatoren für Orte ohne Strom mitgeschickt worden.",
+      "lang": "Nach der ersten Lieferung Ende Februar folgte Anfang März eine zweite. Am 9. März 2022 schrieb Fedorow auf Twitter, die zweite Lieferung Starlink-Stationen sei eingetroffen, und dankte Elon Musk. TeslaNorth berichtete am selben Tag, auf dem Foto sei ein Lastwagen mit offenbar mindestens 28 Terminals zu sehen. Musk antwortete kurz darauf, man habe außerdem Stromadapter für Zigarettenanzünder im Auto, Solar- und Batteriepakete sowie Generatoren für Orte ohne Strom geschickt. Nach Angaben von TeslaNorth hatten erste Geschwindigkeitstests in der Ukraine Downloadraten von 200 Mbit/s ergeben.",
+      "quellen": [
+        {
+          "label": "Fedorow auf X, 09.03.2022",
+          "url": "https://x.com/FedorovMykhailo/status/1501648932824301570"
+        },
+        {
+          "label": "Elon Musk auf X, 09.03.2022",
+          "url": "https://x.com/elonmusk/status/1501676656867614720"
+        },
+        {
+          "label": "TeslaNorth, 09.03.2022",
+          "url": "https://teslanorth.com/2022/03/09/spacex-sends-second-batch-of-starlink-dishes-to-ukraine-and-more/"
+        }
+      ],
+      "x_post_url": "https://x.com/FedorovMykhailo/status/1501648932824301570",
+      "thema_hinweis": "ukraine",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-neuralink-noland-arbaugh",
+      "datum": "2024-01",
+      "datum_genau": "2024-01-29",
+      "firma": "Neuralink",
+      "titel": "Erster Neuralink-Patient steuert Computer per Gedanken",
+      "kurz": "Im Januar 2024 erhielt Noland Arbaugh als erster Mensch ein Neuralink-Implantat. Er ist nach einem Badeunfall unterhalb der Schultern gelähmt. Am 29. Januar 2024 gab Elon Musk bekannt, dass der erste Patient das Implantat bekommen hat und sich gut erholt. Mit dem Implantat kann Arbaugh einen Cursor per Gedanken steuern, im Internet surfen, spielen und weiterlernen.",
+      "lang": "Neuralink entwickelt eine vollständig implantierte, drahtlose Gehirn-Computer-Schnittstelle, die Menschen mit Lähmung mehr Selbstständigkeit geben soll. Die Fähigkeit, Handy und Computer allein mit Gedanken zu bedienen, nennt das Unternehmen Telepathy. Im Januar 2024 wurde Noland Arbaugh als erster Teilnehmer der PRIME-Studie operiert. Vorher bediente er sein Tablet mit einem Mundstab, den ihm eine Pflegeperson einsetzen musste. Elon Musk gab am 29. Januar 2024 bekannt, dass der erste Mensch das Implantat erhalten hat. Neuralink nannte Arbaugh im März 2024 als ersten Patienten. In seinem Rückblick \"A Year of Telepathy\" vom Februar 2025 schreibt Neuralink, Arbaugh könne nun mit dem Cursor selbstständig im Internet surfen, Spiele spielen und sich mit Mathematik, Philosophie, Sprachen und kreativem Schreiben beschäftigen.",
+      "quellen": [
+        {
+          "label": "Neuralink: A Year of Telepathy, 05.02.2025",
+          "url": "https://neuralink.com/updates/a-year-of-telepathy/"
+        },
+        {
+          "label": "CNN, 30.01.2024",
+          "url": "https://www.cnn.com/2024/01/30/business/elon-musk-brain-implant-neuralink-intl-hnk"
+        },
+        {
+          "label": "Wikipedia: Noland Arbaugh",
+          "url": "https://en.wikipedia.org/wiki/Noland_Arbaugh"
+        }
+      ],
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-starlink-helene-milton-kostenlos",
+      "datum": "2024-10",
+      "datum_genau": "2024-10-11",
+      "firma": "Starlink",
+      "titel": "Starlink kostenlos für Betroffene von Helene und Milton",
+      "kurz": "Nach Hurrikan Helene bot Starlink Betroffenen ab dem 2. Oktober 2024 den Dienst für 30 Tage kostenlos an. Nach Hurrikan Milton verlängerte Starlink das Angebot: Am 11. Oktober 2024 teilte das Unternehmen mit, dass der Dienst für Betroffene von Helene oder Milton bis zum Jahresende kostenlos ist. Ein Starlink-Terminal war dafür weiterhin nötig.",
+      "lang": "Hurrikan Helene traf am 26. September 2024 auf Florida und richtete auch in North Carolina, Georgia und Tennessee schwere Schäden an, Hurrikan Milton folgte am 9. Oktober 2024. Am 2. Oktober 2024 kündigte Starlink auf X an, dass der Dienst für Betroffene von Helene und für Helfer 30 Tage lang kostenlos ist. Am 11. Oktober 2024 schrieb Starlink, der Dienst sei für Betroffene von Helene oder Milton nun bis zum Jahresende kostenlos. Laut Space.com galt das Angebot für neue und bestehende Privatkunden in betroffenen Gebieten von Florida, Georgia, North und South Carolina, Tennessee, Kentucky und Virginia. Mehrere Medien wiesen darauf hin, dass neue Nutzer das Terminal weiterhin kaufen mussten, die Gebührenbefreiung betraf den monatlichen Dienst.",
+      "quellen": [
+        {
+          "label": "Starlink auf X, 11.10.2024",
+          "url": "https://x.com/Starlink/status/1844804813592367124"
+        },
+        {
+          "label": "Starlink auf X, 02.10.2024 (30 Tage)",
+          "url": "https://x.com/Starlink/status/1841503492445176151"
+        },
+        {
+          "label": "Space.com, 15.10.2024",
+          "url": "https://www.space.com/spacex-starlink-free-2024-hurricane-helene-milton"
+        },
+        {
+          "label": "Starlink Help Center: Hurricane Relief (Helene and Milton)",
+          "url": "https://starlink.com/support/article/58126733-e4d2-db62-b919-9da261a4e096"
+        }
+      ],
+      "x_post_url": "https://x.com/Starlink/status/1844804813592367124",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-tesla-mobile-supercharger-milton",
+      "datum": "2024-10",
+      "datum_genau": "2024-10-12",
+      "firma": "Tesla",
+      "titel": "Mobile Supercharger mit Megapacks nach Hurrikan Milton",
+      "kurz": "Vor Hurrikan Milton kündigte Teslas Ladeteam am 7. Oktober 2024 an, nach dem Sturm mobile Supercharger einzusetzen, die von Megapack-Speichern versorgt werden, und zwar dort, wo das Laden am stärksten beeinträchtigt ist. Am 12. Oktober 2024 meldete Tesla Charging, dass solche mobilen Supercharger am Supercharger in Brandon, Florida, aufgestellt wurden.",
+      "lang": "Mobile Supercharger sind Ladesäulen auf Plattformen, die mit Megapack-Großspeichern kombiniert werden. Sie können dort laden, wo das Stromnetz oder feste Stationen ausgefallen sind. Am 7. Oktober 2024 schrieb das Konto Tesla Charging auf X, vor dem Sturm stehe die Verfügbarkeit der Supercharger im Mittelpunkt, nach dem Sturm die Wiederherstellung, und man sei bereit, mobile Supercharger mit Megapacks dort einzusetzen, wo der Zugang zum Laden am stärksten betroffen ist. Hurrikan Milton traf Florida am 9. Oktober 2024. Am 12. Oktober 2024 veröffentlichte Tesla Charging, dass mobile Supercharger mit Megapack am Supercharger in Brandon, Florida, im Einsatz sind.",
+      "quellen": [
+        {
+          "label": "Tesla Charging auf X, 12.10.2024 (Einsatz in Brandon, FL)",
+          "url": "https://x.com/TeslaCharging/status/1845133792358342667"
+        },
+        {
+          "label": "Tesla Charging auf X, 07.10.2024 (Ankündigung)",
+          "url": "https://x.com/TeslaCharging/status/1843425572698943902"
+        },
+        {
+          "label": "Notebookcheck, 08.10.2024",
+          "url": "https://www.notebookcheck.net/Free-Starlink-Internet-and-mobile-Tesla-Superchargers-with-Megapacks-set-to-help-in-hurricane-affected-areas.898796.0.html"
+        }
+      ],
+      "x_post_url": "https://x.com/TeslaCharging/status/1845133792358342667",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-musk-foundation-sbp-helene",
+      "datum": "2024-10",
+      "datum_genau": "2024-10-07",
+      "firma": "Musk Foundation",
+      "titel": "2,4 Millionen Dollar für den Wiederaufbau nach Helene",
+      "kurz": "Am 7. Oktober 2024 gab die Hilfsorganisation SBP aus New Orleans bekannt, dass sie von der Musk Foundation 2,4 Millionen US-Dollar erhält. Das Geld sollte die sofortige und langfristige Hilfe für Gemeinden in Florida, Georgia, North Carolina und South Carolina finanzieren, die Hurrikan Helene verwüstet hatte. Dazu gehörten Reparatur und Wiederaufbau von Häusern.",
+      "lang": "SBP ist eine landesweit tätige Organisation für Katastrophenhilfe mit Sitz in New Orleans. In ihrer Mitteilung vom 7. Oktober 2024 schrieb SBP, die Musk Foundation habe 2,4 Millionen US-Dollar für die sofortige und langfristige Hilfe nach Hurrikan Helene im Südosten der USA bereitgestellt. Das Geld sollte Programme in jeder Phase der Katastrophenhilfe unterstützen, darunter die Reparatur und den Wiederaufbau von Häusern sowie Hilfe für Betroffene bei Anträgen auf FEMA-Katastrophenhilfe. SBP-Chef Tim Brady nannte die Summe eine erste große Zuwendung, mit der SBP dort helfen könne, wo der Bedarf am größten ist. Am selben Tag bedankte sich SBP auch auf X bei der Musk Foundation.",
+      "quellen": [
+        {
+          "label": "SBP auf X, 07.10.2024",
+          "url": "https://x.com/SBPUSA/status/1843308360923246624"
+        },
+        {
+          "label": "SBP Pressemitteilung, 07.10.2024 (Archiv)",
+          "url": "https://web.archive.org/web/20260613055427/https://www.sbpusa.org/blog/musk-foundation-donates-2-4-million-to-support-sbp/"
+        }
+      ],
+      "x_post_url": "https://x.com/SBPUSA/status/1843308360923246624",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-starlink-north-carolina-helene",
+      "datum": "2024-10",
+      "datum_genau": "2024-10-01",
+      "firma": "Starlink",
+      "titel": "Starlink-Terminals für den Westen von North Carolina",
+      "kurz": "Hurrikan Helene zerstörte Ende September 2024 im Westen von North Carolina Straßen, Strom- und Telefonnetze. SpaceX schickte Starlink-Terminals in die betroffenen Gebiete. Die Hilfsorganisation Love & Life Foundation berichtet, SpaceX habe ihr über 300 Starlink-Systeme mit drei Monaten kostenlosem Dienst gespendet, die sie an Rettungskräfte und Gemeinden verteilte.",
+      "lang": "Nach Helene waren viele Orte in den Bergen von North Carolina nicht mehr per Telefon oder Mobilfunk erreichbar. Am 1. Oktober 2024 schrieb Elon Musk auf X, SpaceX habe seit der Katastrophe so viele Starlink-Terminals wie möglich in die betroffenen Gebiete geschickt. Die Love & Life Foundation berichtet, SpaceX habe innerhalb von 30 Minuten nach ihrer Anfrage zugesagt, Starlink-Systeme zu spenden; aus zunächst 12 Geräten wurden über 300, jeweils mit drei Monaten kostenlosem Dienst. Die Organisation verteilte sie an Gemeindezentren sowie an Rettungsdienst, Feuerwehr, Polizei und freiwillige Rettungsteams. Das Ministerium für öffentliche Sicherheit von North Carolina berichtet, dass 24 Countys mit Hilfe der Nationalgarde und der Polizei Starlink-Kits erhielten.",
+      "quellen": [
+        {
+          "label": "Elon Musk auf X, 01.10.2024",
+          "url": "https://x.com/elonmusk/status/1840987806388179258"
+        },
+        {
+          "label": "Love & Life Foundation: Hurricane Helene",
+          "url": "https://loveandlifefoundation.com/hurricane-helene/"
+        },
+        {
+          "label": "NC DPS: Helene Response, Communications, 06.11.2024",
+          "url": "https://www.ncdps.gov/blog/2024/11/06/helene-response-communications"
+        },
+        {
+          "label": "WRAL, 01.10.2024",
+          "url": "https://www.wral.com/story/helene-recovery-nc-lawmaker-teams-up-with-elon-musk-to-help-restore-internet-in-western-north-carolina/21653155/"
+        }
+      ],
+      "x_post_url": "https://x.com/elonmusk/status/1840987806388179258",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-starlink-los-angeles-braende",
+      "datum": "2025-01",
+      "datum_genau": "2025-01-16",
+      "firma": "Starlink",
+      "titel": "1.350 kostenlose Starlink-Kits bei den Bränden in Los Angeles",
+      "kurz": "Bei den Waldbränden im Raum Los Angeles im Januar 2025 stellte das Starlink-Team 1.350 kostenlose Kits für Feuerwehren und andere Hilfsorganisationen bereit, von Orange County bis Malibu. Zusätzlich schaltete Starlink für Tausende betroffene Kunden im Raum Los Angeles den Dienst kostenlos. Das teilte SpaceX am 16. Januar 2025 auf X mit.",
+      "lang": "Anfang Januar 2025 brannten im Großraum Los Angeles mehrere große Feuer, darunter in Pacific Palisades und Altadena. Viele Menschen mussten ihre Häuser verlassen, örtlich fielen Strom und Kommunikation aus. Am 16. Januar 2025 schrieb SpaceX auf X, das Starlink-Team habe 1.350 kostenlose Kits an Feuerwehren und andere Organisationen der Katastrophenhilfe von Orange County bis Malibu gegeben. Außerdem habe Starlink für Tausende Kunden, die von den Bränden im Raum Los Angeles betroffen waren, den Dienst kostenlos geschaltet. Teslarati berichtete zuvor, dass Starlink betroffenen Kunden einen Monat kostenlosen Dienst gutgeschrieben hatte und Cybertrucks als mobile Basisstationen mit Starlink und freiem WLAN eingesetzt wurden.",
+      "quellen": [
+        {
+          "label": "SpaceX auf X, 16.01.2025",
+          "url": "https://x.com/SpaceX/status/1880020434843795783"
+        },
+        {
+          "label": "Teslarati, 13.01.2025",
+          "url": "https://www.teslarati.com/tesla-la-fire-relief-cybertrucks-starlink/"
+        }
+      ],
+      "x_post_url": "https://x.com/SpaceX/status/1880020434843795783",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-neuralink-brad-smith-als",
+      "datum": "2025-05",
+      "datum_genau": "2025-05-05",
+      "firma": "Neuralink",
+      "titel": "ALS-Patient schneidet Video per Gedanken und spricht mit eigener Stimme",
+      "kurz": "Brad Smith ist der dritte Mensch mit einem Neuralink-Implantat und der erste mit ALS. Ende April 2025 veröffentlichte er ein Video, das er nach eigenen Angaben mit dem Implantat geschnitten hat, indem er den Mauszeiger per Gedanken steuerte. Für die Erzählstimme wurde aus alten Aufnahmen mit KI eine Nachbildung seiner Stimme erzeugt, bevor er sie durch ALS verlor.",
+      "lang": "ALS ist eine Nervenerkrankung, bei der Betroffene nach und nach die Kontrolle über Muskeln verlieren, auch über das Sprechen. Brad Smith konnte sich zuvor nur mit Augensteuerung verständigen, die in dunklen Räumen am besten funktionierte. Mit dem Neuralink-Implantat steuert er den Cursor auf seinem MacBook, indem er an Bewegungen von Zunge und Kiefer denkt. In seinem Video erklärt er, es sei das erste, das mit Neuralink oder einer Gehirn-Computer-Schnittstelle geschnitten wurde. Business Insider berichtete am 5. Mai 2025 darüber. Das Video zeigt auch, wie Smith mit seinen Kindern Videospiele spielt. Neuralink bestätigte im Februar 2025, dass Brad neben Noland und Alex zu den ersten drei Teilnehmern mit Telepathy gehört.",
+      "quellen": [
+        {
+          "label": "Business Insider, 05.05.2025",
+          "url": "https://www.businessinsider.com/als-neuralink-patient-edits-video-brain-ai-voice-elon-musk-2025-5"
+        },
+        {
+          "label": "Neuralink: A Year of Telepathy, 05.02.2025",
+          "url": "https://neuralink.com/updates/a-year-of-telepathy/"
+        }
+      ],
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "tat-starlink-schulen-ghana",
+      "datum": "2025-09",
+      "datum_genau": "2025-09-13",
+      "firma": "Starlink",
+      "titel": "Starlink bringt Schulen in Ghana ans Internet",
+      "kurz": "In Ghana haben nach Angaben von Starlink mehr als 22.000 Schülerinnen und Schüler an 85 Schulen in abgelegenen Regionen zuverlässiges Internet bekommen. Die Kits wurden zusammen mit der gemeinnützigen Organisation Our Future Prize in den Regionen Volta, Eastern, Oti und Central aufgestellt. Die Downloadgeschwindigkeit stieg dabei von unter 5 auf über 200 Mbit/s.",
+      "lang": "Viele ländliche Schulen in Ghana hatten bisher kaum oder gar keinen Internetzugang. Die Ghana News Agency berichtete am 13. September 2025, dass in der Volta-Region 30 Schulen im Rahmen des Projekts \"Connect the Unconnected\" an das Starlink-Internet angeschlossen werden sollten, gemeinsam mit Learning Upgrade, Our Future Prize und Starlink for Good. Starlink selbst berichtet auf seiner Seite, dass inzwischen mehr als 22.000 Schüler an 85 Schulen in abgelegenen Teilen Ghanas zuverlässiges Internet haben und die Downloadgeschwindigkeit von unter 5 auf über 200 Mbit/s gestiegen ist. Dadurch können die Schüler Online-Lernangebote in Mathematik und Englisch nutzen. Our Future Prize veröffentlicht eine Liste der angeschlossenen Schulen.",
+      "quellen": [
+        {
+          "label": "Starlink: Fast, reliable internet for schools in Ghana",
+          "url": "https://starlink.com/stories/starlink-for-schools-in-ghana"
+        },
+        {
+          "label": "Ghana News Agency, 13.09.2025",
+          "url": "https://gna.org.gh/2025/09/starlink-partners-connects-30-volta-schools-to-high-speed-internet/"
+        },
+        {
+          "label": "Our Future Prize: Ghana",
+          "url": "https://www.ourfutureprize.org/ghana"
+        }
+      ],
+      "x_post_url": "",
+      "status": "geprueft"
+    }
+  ]
+}

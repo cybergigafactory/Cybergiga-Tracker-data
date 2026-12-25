@@ -1,0 +1,162 @@
+{
+  "seite": "Werkbank",
+  "pfad": "/werkbank",
+  "status": "lokaler Prototyp, nicht veroeffentlicht",
+  "stand": "2026-12-25",
+  "hinweis": "Nur lokale Vorschau. Nichts live, nichts in Grok Build. Backlog B3 bleibt geparkt, bis Rappy neue Website-Ideen anfragt.",
+  "unterzeile": "Eigenes DCF und fremde Modelle",
+  "eigenes_modell": {
+    "bereich": "Eigenes Modell",
+    "titel": "Tesla-Bewertung",
+    "kategorie": "DCF",
+    "text_saetze": [
+      "Hier steht Rappys eigenes Bewertungsmodell mit den Segmenten Auto, Energy und den weiteren Geschäftsfeldern.",
+      "Die Karte ist ein Platzhalter und verlinkt auf die bestehende Seite Tesla-Bewertung."
+    ],
+    "link_label": "Zum eigenen Modell",
+    "link": "https://cybergigafactory.grok.me/tesla-bewertung",
+    "lokaler_stand": "/workspace/GrokBot/webseiten/cybergigafactory/finanzen-menue-2026-11-16/tesla-bewertung.html",
+    "daten_defaults": "/workspace/GrokBot/webseiten/cybergigafactory/finanzen-menue-2026-11-16/daten/tesla-dcf-defaults.json",
+    "platzhalter": true
+  },
+  "externer_kopf": {
+    "name": "Cern Basher",
+    "handle": "@CernBasher",
+    "profil": "https://x.com/CernBasher",
+    "rolle": "CFA, CIO Brilliant Advice",
+    "rolle_belege": {
+      "cfa": "Öffentliche Teamseite brilliantadvice.net nennt Cern Basher, CFA, Chartered Financial Analyst 1996. Nur als Rollenangabe, kein Marketing.",
+      "cio": "X-Profilbeschreibung, abgerufen am 25.12.2026: Co-Founder und Chief Investment Officer at Brilliant Advice. Zusatz dort: My posts here are not financial advice."
+    },
+    "einordnung": "Cern Basher ist Chartered Financial Analyst und Chief Investment Officer bei Brilliant Advice. Die Karten fassen seine öffentlichen X-Beiträge sachlich zusammen und ersetzen weder das eigene Modell noch eine eigene Rechnung.",
+    "disclaimer": "Keine Anlageberatung. Die verlinkten Beiträge sind fremde Thesen und Modelle von Cern Basher, keine Empfehlung zum Kauf oder Verkauf."
+  },
+  "karten": [
+    {
+      "nr": 1,
+      "kategorie": "Narrative",
+      "titel": "Das Zeitfenster lügt",
+      "saetze": [
+        "Cern Basher zeigt am Tesla-Chart, wie sich mit dem gewählten Start, Ende und Zeithorizont fast jede Börsengeschichte erzählen lässt.",
+        "Der Chart bleibt gleich, nur das Fenster wechselt, und je kürzer der Ausschnitt ist, desto leichter lässt sich die Geschichte erzählen."
+      ],
+      "datum": "23.08.2026",
+      "datum_utc": "2026-08-23T21:12:00.000Z",
+      "url": "https://x.com/CernBasher/status/2091634586048446905",
+      "quell_titel": "The Great Tesla Stock Narrative Machine",
+      "quell_typ": "X-Artikel",
+      "autor": "@CernBasher",
+      "verifikation": "verifiziert",
+      "filter": "passt, Narrative Machine, kein Ausschluss",
+      "kern": "Artikel zeigt schrittweise, wie Tesla-Narrative vom Fenster 2026 YTD bis zurück zu 2020 kippen. Lehre: nur das Zeitfenster ändert sich, nicht der Chart."
+    },
+    {
+      "nr": 2,
+      "kategorie": "Bewertung",
+      "titel": "Pre-Revenue ist nicht null",
+      "saetze": [
+        "Cern Basher bewertet Tesla als Summe der Teile und schreibt, dass Geschäfte vor dem Umsatz trotzdem Wert haben können.",
+        "Wer Robotaxi, Optimus, Autobidder und Robotrucking nur auslässt, weil sie noch kaum Umsatz zeigen, behandelt sie so, als wären sie wertlos."
+      ],
+      "datum": "25.08.2025",
+      "datum_utc": "2025-08-25T16:26:15.000Z",
+      "url": "https://x.com/CernBasher/status/1960015880034591206",
+      "quell_titel": "Tesla Valuation - Sum of the Parts",
+      "quell_typ": "X-Artikel",
+      "autor": "@CernBasher",
+      "verifikation": "verifiziert, mit Hinweis",
+      "hinweis": "Der Artikel trägt den Titel Sum of the Parts und sagt ausdrücklich, Pre-Revenue-Geschäfte können viel Wert haben. Die Wörter Real Options und DCF kommen im Artikeltext nicht vor. Der Backlog-Titel nennt Real Options als Einordnung, nicht als Zitat.",
+      "filter": "passt, Sum-of-Parts, kein Ausschluss",
+      "kern": "Sum-of-the-Parts über Autos, Energy, Service, dann Robotaxi, Semi, Robotrucking, Optimus und Autobidder. Pre-revenue is not worthless."
+    },
+    {
+      "nr": 3,
+      "kategorie": "Robotaxi",
+      "titel": "Die eine Robotaxi-Zahl",
+      "saetze": [
+        "Cern Basher leitet aus zwei offiziellen Datenpunkten von Ashok eine wöchentliche Wachstumsrate der bezahlten autonomen Robotaxi-Meilen von 17,06 Prozent ab.",
+        "Sein Chart zeigt 984.969 Meilen, bis zum 3. September rechnet er mit etwas über einer Million, eine eigene Flottenzahl nennt der Post nicht."
+      ],
+      "datum": "04.09.2026",
+      "datum_utc": "2026-09-04T12:01:42.000Z",
+      "url": "https://x.com/CernBasher/status/2095844751777943716",
+      "quell_titel": "One Million Paid Autonomous Robotaxi Miles",
+      "quell_typ": "Langpost",
+      "autor": "@CernBasher",
+      "verifikation": "verifiziert, mit Hinweis",
+      "hinweis": "17,06 Prozent Wochenwachstum steht im Volltext. Das Wort Flotte kommt nur als Robotaxi fleet im Zusammenhang mit dem Cybercab vor, ohne Flottengröße. Der zitierte Post 2095838890435260556 stammt nicht von Cern Basher.",
+      "filter": "passt, Robotaxi-Meilen, kein Ausschluss",
+      "kern": "One Million Paid Autonomous Robotaxi Miles. Weekly growth 17.06 percent over 43 days from Q2 call to Sept 3."
+    },
+    {
+      "nr": 4,
+      "kategorie": "Optimus",
+      "titel": "1 Bot = 911 Autos",
+      "saetze": [
+        "Cern Basher setzt den Gewinn eines Humanoid-Bots dem Gewinn aus dem Verkauf von 911 Fahrzeugen gleich und den eines Robotaxis dem Gewinn aus 31 Fahrzeugen.",
+        "Die 911 ergibt sich in seinem Vergleich erst im Szenario mit Batteriegrenze und fünf Jahren Nutzung, nicht schon beim reinen Einjahresvergleich."
+      ],
+      "datum": "17.07.2024",
+      "datum_utc": "2024-07-17T13:29:16.000Z",
+      "url": "https://x.com/CernBasher/status/1813566640568615163",
+      "quell_titel": "Tesla Visualized - Bots and Robotaxi",
+      "quell_typ": "Langpost mit Zitat",
+      "autor": "@CernBasher",
+      "verifikation": "verifiziert",
+      "hinweis": "Der verlinkte Post nennt 911 und 31 und verweist auf den eigenen Detailpost vom 13.07.2024, https://x.com/CernBasher/status/1811957530840453192. Dort steht 911x im dritten Szenario.",
+      "filter": "passt, Optimus-Äquivalenz, kein Ausschluss",
+      "kern": "One Humanoid Bot = the profits from selling 911 vehicles. One Robotaxi = the profits from selling 31 vehicles."
+    },
+    {
+      "nr": 5,
+      "kategorie": "Energy",
+      "titel": "Energy ist kein Nebenbei",
+      "saetze": [
+        "Nach dem Bericht zu Produktion und Auslieferungen im zweiten Quartal 2024 schreibt Cern Basher, Tesla Energy sollte von der Wall Street nicht länger ignoriert werden.",
+        "Die genannte Kapazität der Megafactory in Lathrop von 40 GWh setzt er beim damaligen Margenstand dem Bruttogewinn von etwa 430.000 Model Y gleich."
+      ],
+      "datum": "10.07.2024",
+      "datum_utc": "2024-07-10T16:42:11.000Z",
+      "url": "https://x.com/CernBasher/status/1811078477245796543",
+      "quell_titel": "Tesla Energy: What it Means in Model Y Equivalents",
+      "quell_typ": "Langpost",
+      "autor": "@CernBasher",
+      "verifikation": "gefunden und verifiziert",
+      "hinweis": "Im Backlog fehlte die URL. Gewählt als bester primärer Treffer zu Energy Storage, weil der Post sagt, Tesla Energy solle nicht länger ignoriert werden. Capital Efficiency ist dort nicht das Thema. Der Artikel vom 19.01.2026, https://x.com/CernBasher/status/2013343710918963577, behandelt Capital Efficiency, aber nicht Energy als Kern. Alternative Energy-Posts: 1915775045240058064 vom 25.04.2025 und Powercore 2130454958889668672 vom 09.12.2026.",
+      "filter": "passt, Energy Storage, kein Ausschluss",
+      "kern": "Tesla Energy should no longer be ignored by Wall Street. Lathrop 40 GWh equivalent to gross profit from about 430,000 Model Y."
+    },
+    {
+      "nr": 6,
+      "kategorie": "Digital Optimus",
+      "titel": "Digital Optimus",
+      "saetze": [
+        "Cern Basher beschreibt Digital Optimus als Nutzung ungenutzter Inferenzleistung von Fahrzeugen mit AI4 und von Supercharger-Standorten für digitale Mitarbeiter.",
+        "Zusammen mit Terafab setzt er den Barwert dieses verdeckten Werts auf etwa 2,2 Billionen Dollar."
+      ],
+      "datum": "27.03.2026",
+      "datum_utc": "2026-03-27T19:53:51.000Z",
+      "url": "https://x.com/CernBasher/status/2037619126177300939",
+      "quell_titel": "Tesla's $2 Trillion Hidden Value",
+      "quell_typ": "X-Artikel",
+      "autor": "@CernBasher",
+      "verifikation": "verifiziert",
+      "hinweis": "Der Artikel beginnt mit The Present Value of Digital Optimus und rechnet danach Terafab dazu. Kein Brilliant-Advice-Marketing im Text.",
+      "filter": "passt, Digital Optimus und Terafab, kein Ausschluss",
+      "kern": "Digital Optimus on idle inference. Combined hidden present value with TERAFAB about 2.2 trillion dollars."
+    }
+  ],
+  "naechster_kopf": {
+    "bereich": "Nächster Kopf (in Vorbereitung)",
+    "titel": "Nächster Kopf",
+    "text": "Hier kommt später ein weiterer externer Kopf. Noch kein Name und kein Inhalt.",
+    "platzhalter": true
+  },
+  "filter_raus_geprueft": [
+    "kein Bitcoin Softwar oder Black Hole als Kern",
+    "kein Strategy oder MSTR",
+    "kein Brilliant Advice Marketing",
+    "kein Lucid-Diss",
+    "kein reiner Fiat-Essay"
+  ]
+}
