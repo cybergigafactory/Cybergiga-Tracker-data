@@ -1,0 +1,545 @@
+{
+  "titel": "FSD & TAD Entwicklung",
+  "untertitel": "Von der ersten Beta bis zum autonomen Fahren: Meilensteine, Fahrvideos und Vergleiche.",
+  "stand": "2026-12-25",
+  "hinweis": "Datenbasis von Jarvis für B2 (/fsd-entwicklung), noch nicht live. Alle Einträge sind an den angegebenen Quellen geprüft. Texte vor Veröffentlichung redaktionell prüfen.",
+  "einleitung": [
+    "Tesla arbeitet seit Jahren daran, dass Autos immer mehr Fahraufgaben selbst übernehmen. In den USA heißt das System FSD (Supervised), in Europa wird es inzwischen TAD genannt, kurz für Tesla Assisted Driving. Beide Namen meinen ein Fahrassistenzsystem: Das Auto lenkt, beschleunigt und bremst, aber die Person am Steuer bleibt verantwortlich und muss jederzeit bereit sein, selbst einzugreifen.",
+    "Technisch setzt Tesla auf Vision-Only, das Auto orientiert sich also vor allem mit Kameras. Die Bilder wertet ein Neuronales Netz aus, das aus sehr vielen Fahrbeispielen gelernt hat. Seit Version 12 arbeitet dieses Netz End-to-End: Es übersetzt Kamerabilder direkt in Lenk-, Brems- und Beschleunigungsbefehle, statt festen Regeln aus programmiertem Code zu folgen. Neue Software kommt per OTA-Update ins Auto, also über das Internet und ohne Werkstattbesuch. Der aktuelle Fahrcomputer heißt AI4, die Vorgängergeneration HW3.",
+    "Beim Robotaxi fährt das Auto Fahrgäste, die es per App bestellen. Fährt es dabei ohne Aufsichtsperson an Bord, spricht man von Unsupervised. Eine Intervention ist ein Eingriff, bei dem ein Mensch die Steuerung übernimmt. Im Schattenmodus rechnet die Software im Hintergrund mit, ohne das Auto zu steuern, und Tesla kann ihre Entscheidungen mit dem vergleichen, was der Fahrer tatsächlich tut. Der Zeitstrahl unten zeigt, wie sich das System von der ersten Beta 2020 bis zu den Freigaben in der Schweiz und in Deutschland im Dezember 2026 entwickelt hat."
+  ],
+  "glossar": [
+    {
+      "begriff": "FSD (Supervised)",
+      "erklaerung": "Teslas Fahrassistenzsystem, das auf Straßen in der Stadt und auf der Autobahn lenken, abbiegen, bremsen und beschleunigen kann, während der Fahrer es ständig überwacht."
+    },
+    {
+      "begriff": "TAD",
+      "erklaerung": "Tesla Assisted Driving, der Name, unter dem FSD (Supervised) in Europa zugelassen und angeboten wird."
+    },
+    {
+      "begriff": "Vision-Only",
+      "erklaerung": "Ein Ansatz, bei dem das Auto seine Umgebung vor allem über Kameras erfasst und nicht über Radar."
+    },
+    {
+      "begriff": "Neuronales Netz",
+      "erklaerung": "Ein Computerprogramm, das nicht mit festen Regeln programmiert wird, sondern Muster aus sehr vielen Beispielen lernt."
+    },
+    {
+      "begriff": "End-to-End",
+      "erklaerung": "Ein Aufbau, bei dem ein einziges gelerntes System Kamerabilder direkt in Fahrbefehle wie Lenken, Bremsen und Beschleunigen übersetzt."
+    },
+    {
+      "begriff": "OTA-Update",
+      "erklaerung": "Eine neue Softwareversion, die über das Internet ins Auto geladen wird, ohne dass ein Werkstattbesuch nötig ist."
+    },
+    {
+      "begriff": "AI4",
+      "erklaerung": "Teslas Fahrcomputer der vierten Generation, auch HW4 genannt, der mehr Rechenleistung für die neuesten FSD-Versionen bietet als der Vorgänger HW3."
+    },
+    {
+      "begriff": "HW3",
+      "erklaerung": "Teslas Fahrcomputer der dritten Generation, auf dem die neueren FSD-Versionen wie v13 nicht in vollem Umfang laufen."
+    },
+    {
+      "begriff": "Robotaxi",
+      "erklaerung": "Ein Auto, das Fahrgäste ohne menschlichen Fahrer befördert und meist per App bestellt wird."
+    },
+    {
+      "begriff": "Unsupervised",
+      "erklaerung": "Fahren ohne Aufsicht, also ohne dass ein Mensch im Auto die Fahrt überwachen oder eingreifen muss."
+    },
+    {
+      "begriff": "Intervention",
+      "erklaerung": "Ein Eingriff, bei dem der Fahrer oder eine Aufsichtsperson die Steuerung übernimmt, weil das System die Situation nicht selbst lösen soll."
+    },
+    {
+      "begriff": "Schattenmodus",
+      "erklaerung": "Ein Betriebsmodus, in dem die Software im Hintergrund mitrechnet, ohne das Auto zu steuern, damit ihre Entscheidungen mit dem echten Fahrverhalten verglichen werden können."
+    }
+  ],
+  "eintraege": [
+    {
+      "id": "fsd-beta-start-2020",
+      "datum": "2020-10",
+      "datum_genau": "2020-10-20",
+      "typ": "meilenstein",
+      "version": "FSD Beta",
+      "titel": "Die erste FSD Beta geht an ausgewählte Fahrer",
+      "kurz": "Am 20. Oktober 2020 begann Tesla mit der Verteilung der FSD Beta. Zunächst bekam sie nur eine kleine Gruppe von Fahrern aus dem Early-Access-Programm. Die Fahrer mussten weiter die Hände am Lenkrad halten, den Verkehr beobachten und jederzeit bereit sein zu übernehmen.",
+      "lang": "Elon Musk hatte eine Woche zuvor angekündigt, dass eine begrenzte FSD Beta am folgenden Dienstag erscheinen werde, zunächst nur für eine kleine Zahl erfahrener und vorsichtiger Fahrer. Am 20. Oktober 2020 bestätigte er, dass die Verteilung in dieser Nacht beginne, und schrieb, sie werde extrem langsam und vorsichtig erfolgen. Die Beta sollte die bisherigen Funktionen wie das Halten an Ampeln und Stoppschildern um das Fahren in der Stadt erweitern. Schon damals galt: Das System unterstützte den Fahrer, die Verantwortung blieb bei ihm. Damit begann die öffentliche Testphase, aus der später FSD (Supervised) wurde.",
+      "quellen": [
+        {
+          "label": "Electrek, 20.10.2020",
+          "url": "https://electrek.co/2020/10/20/tesla-full-self-driving-beta-rollout-elon-musk-slow-cautious/"
+        },
+        {
+          "label": "Elon Musk auf X, 12.10.2020",
+          "url": "https://x.com/elonmusk/status/1315616137464307718"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "https://x.com/elonmusk/status/1315616137464307718",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-tesla-vision-2021",
+      "datum": "2021-05",
+      "datum_genau": "2021-05-25",
+      "typ": "meilenstein",
+      "version": "Tesla Vision",
+      "titel": "Tesla Vision: neue Model 3 und Model Y ohne Radar",
+      "kurz": "Im Mai 2021 hörte Tesla auf, in neue Model 3 und Model Y für Nordamerika einen nach vorn gerichteten Radarsensor einzubauen. Autopilot sollte sich dort nur noch auf Kameras verlassen. Einige Funktionen waren anfangs eingeschränkt und sollten per Software-Update zurückkommen.",
+      "lang": "Tesla hatte die kamerabasierte Variante von Autopilot während der begrenzten FSD Beta entwickelt. Ab Mai 2021 wurden Model 3 und Model Y in Nordamerika ohne Radarsensor gebaut. Tesla begründete den Anfang mit diesen beiden Modellen damit, dass es sie am häufigsten verkauft und so in kurzer Zeit viele Daten aus dem Alltag sammeln kann. Übergangsweise war Autosteer auf diesen Fahrzeugen nur bis 75 Meilen pro Stunde verfügbar, und Smart Summon konnte bei Auslieferung deaktiviert sein. Model S und Model X waren zunächst nicht betroffen. Dieser Schritt ist die Grundlage des Vision-Only-Ansatzes, auf dem auch FSD aufbaut.",
+      "quellen": [
+        {
+          "label": "The Verge, 25.05.2021",
+          "url": "https://www.theverge.com/2021/5/25/22453518/tesla-vision-radar-autopilot-model-3-y-fsd"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-beta-nordamerika-2022",
+      "datum": "2022-11",
+      "datum_genau": "2022-11-24",
+      "typ": "meilenstein",
+      "version": "FSD Beta",
+      "titel": "FSD Beta für alle Käufer in Nordamerika",
+      "kurz": "Am 24. November 2022 teilte Elon Musk mit, dass die FSD Beta nun jedem in Nordamerika zur Verfügung steht, der sie gekauft hat und sie über den Bildschirm im Auto anfordert. Aus einem Testprogramm für ausgewählte Fahrer wurde damit ein Angebot für alle Käufer in den USA und Kanada.",
+      "lang": "Zwei Jahre lang war die FSD Beta nur schrittweise gewachsen, zunächst mit ausgewählten Fahrern und später mit immer mehr Teilnehmern. Am 24. November 2022 schrieb Elon Musk auf X, die Tesla Full Self-Driving Beta sei nun für jeden in Nordamerika verfügbar, der sie auf dem Bildschirm im Auto anfordert, sofern er die Option gekauft hat. Er gratulierte dem Autopilot- und AI-Team zu diesem Meilenstein. Der Beitrag gehört zu den meistbeachteten FSD-Ankündigungen dieser Zeit. Für Interessenten heißt das: Ab diesem Zeitpunkt konnten Käufer in Nordamerika die Beta selbst ausprobieren, weiterhin unter ständiger Aufsicht.",
+      "quellen": [
+        {
+          "label": "Elon Musk auf X, 24.11.2022",
+          "url": "https://x.com/elonmusk/status/1595682322707267584"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "https://x.com/elonmusk/status/1595682322707267584",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-video-austin-demo-2023",
+      "datum": "2023-10",
+      "datum_genau": "2023-10-17",
+      "typ": "video",
+      "version": "FSD Beta",
+      "titel": "Video: FSD-Demofahrt durch Austin",
+      "kurz": "Am 17. Oktober 2023 veröffentlichte Tesla ein gut fünfminütiges Video einer FSD-Demofahrt in Austin. Tesla erklärte dazu, dass die FSD-Funktionen die Welt mit visuellen neuronalen Netzen wahrnehmen, ähnlich wie Menschen, und durch Flottenlernen aus sehr vielen Fahrsituationen lernen.",
+      "lang": "Das Video dauert etwa 5 Minuten und 10 Sekunden und zeigt die Fahrt aus dem Auto heraus, mit Blick auf Straße, Verkehr und Bildschirm. Tesla schrieb zum Video, die FSD-Funktionen nutzten visuelle neuronale Netze, um die Welt wahrzunehmen und zu verstehen, so wie Menschen es tun. Durch den eigenen Ansatz des Flottenlernens könne Tesla anonymisierte Daten seiner Fahrzeuge sammeln, sodass die neuronalen Netze aus um Größenordnungen mehr Fahrszenarien gelernt hätten als ein durchschnittlicher Fahrer, einschließlich ungewöhnlicher Situationen. Das Video ist ein offizieller Eindruck davon, wie FSD im Herbst 2023 im Stadtverkehr von Austin fuhr.",
+      "quellen": [
+        {
+          "label": "Tesla auf X, 17.10.2023 (Video, ca. 5:10 Min.)",
+          "url": "https://x.com/Tesla/status/1714299552944078934"
+        }
+      ],
+      "video_url": "https://x.com/Tesla/status/1714299552944078934",
+      "x_post_url": "https://x.com/Tesla/status/1714299552944078934",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-v12-kunden-2024",
+      "datum": "2024-03",
+      "datum_genau": "2024-03-16",
+      "typ": "meilenstein",
+      "version": "FSD Beta v12.3",
+      "titel": "FSD v12 mit End-to-End-Netz erreicht tausende Kunden",
+      "kurz": "Am 16. März 2024 wurde FSD Beta v12.3 an tausende Kundenfahrzeuge in den USA verteilt, auch an der Ostküste. Mit Version 12 steuerte ein neuronales Netz das Fahren in der Stadt, statt eines großen Blocks handgeschriebener Regeln. Wenige Tage später begann Tesla, von Supervised Full Self-Driving zu sprechen.",
+      "lang": "Teslarati berichtete am 16. März 2024 unter Berufung auf den Software-Tracker Teslascope, dass Tesla FSD Beta v12.3 an tausende Kundenfahrzeuge in den USA verteilt hatte, darunter Fahrzeuge an der Ostküste. Nutzer in dem Thread berichteten, dass die Version in vielen US-Bundesstaaten ankam. In Kanada war sie zu diesem Zeitpunkt nur für Tesla-Mitarbeiter verfügbar. Kunden mit HW4-Fahrzeugen erhielten diese Welle noch nicht, obwohl die Version bei Mitarbeitern mit HW4 bereits lief. Version 12 war der große Umbau: Das Fahren in der Stadt übernahm ein neuronales Netz, das aus Videos gelernt hatte. Ende März 2024 berichtete Electrek, dass Tesla und Elon Musk begonnen hatten, den Begriff Supervised Full Self-Driving zu verwenden, weil der Fahrer das System überwachen muss.",
+      "quellen": [
+        {
+          "label": "Teslarati, 16.03.2024",
+          "url": "https://www.teslarati.com/tesla-fsd-beta-v12-3/"
+        },
+        {
+          "label": "Electrek, 28.03.2024",
+          "url": "https://electrek.co/2024-03-28/tesla-supervised-full-self-driving-language/"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-vergleich-regeln-end-to-end-2024",
+      "datum": "2024-03",
+      "datum_genau": "2024-03-16",
+      "typ": "vergleich",
+      "version": "FSD v11 vs. FSD v12",
+      "titel": "Vergleich: feste Regeln in v11 gegen End-to-End in v12",
+      "kurz": "Bis Version 11 erkannten neuronale Netze zwar, was auf der Straße passiert, aber viele Fahrentscheidungen traf Code, den Ingenieure von Hand geschrieben hatten. Mit Version 12 übernahm ein End-to-End-Netz auch Planung und Steuerung. Elon Musk sprach von über 300.000 Zeilen C++ in Version 11, von denen in Version 12 fast nichts übrig blieb.",
+      "lang": "Alt: In Version 11 verarbeiteten neuronale Netze die Kamerabilder und erkannten Spuren, Fahrzeuge, Fußgänger und Schilder. Was das Auto daraus machte, bestimmte zu großen Teilen handgeschriebener Code, zum Beispiel mit eigenen Regeln für Kreisverkehre. Neu: In Version 12 lernt ein neuronales Netz das Fahrverhalten aus Videos echter Fahrten und gibt direkt Lenk-, Brems- und Beschleunigungsbefehle aus. Bei einer Livestream-Fahrt mit v12 im August 2023 erklärte Elon Musk laut InsideEVs, Version 11 habe einen ausdrücklichen Steuerungsstack mit über 300.000 Zeilen C++, während Version 12 davon im Grunde nichts mehr habe. Für Fahrer zeigte sich der Unterschied vor allem in einem gleichmäßigeren, menschlicheren Fahrstil, etwa beim Abbiegen bei schlechter Sicht. Die Verantwortung des Fahrers blieb aber gleich: Er muss weiter aufpassen und jederzeit übernehmen können.",
+      "quellen": [
+        {
+          "label": "InsideEVs, 28.08.2023 (Archiv)",
+          "url": "https://web.archive.org/web/20261210152548/https://insideevs.com/news/683889/tesla-ceo-elon-musk-fsd-v12-demonstration/"
+        },
+        {
+          "label": "Teslarati, 16.03.2024",
+          "url": "https://www.teslarati.com/tesla-fsd-beta-v12-3/"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-video-fast-ueberall-2024",
+      "datum": "2024-08",
+      "datum_genau": "2024-08-29",
+      "typ": "video",
+      "version": "FSD (Supervised)",
+      "titel": "Video: FSD Supervised fährt fast überall hin",
+      "kurz": "Am 29. August 2024 zeigte Tesla in einem 80 Sekunden langen Video Fahrten mit FSD (Supervised) unter dem Satz, das System könne einen fast überall hinfahren. Das Video stammt aus der Zeit, als v12 bereits bei Kunden lief.",
+      "lang": "Tesla veröffentlichte das Video auf X mit dem Text: FSD Supervised can drive you almost anywhere. Es dauert etwa 80 Sekunden. Der Zusatz Supervised ist wichtig: Auch wenn das Auto die Fahrt weitgehend selbst erledigt, muss der Fahrer aufmerksam bleiben und jederzeit eingreifen können. Für Einsteiger ist das Video ein kurzer, offizieller Eindruck davon, wie sich FSD (Supervised) im Alltag zeigt, ohne dass man selbst im Auto sitzen muss.",
+      "quellen": [
+        {
+          "label": "Tesla auf X, 29.08.2024 (Video, ca. 1:20 Min.)",
+          "url": "https://x.com/Tesla/status/1829262126172803212"
+        }
+      ],
+      "video_url": "https://x.com/Tesla/status/1829262126172803212",
+      "x_post_url": "https://x.com/Tesla/status/1829262126172803212",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-v13-ai4-2024",
+      "datum": "2024-12",
+      "datum_genau": "2024-12-17",
+      "typ": "meilenstein",
+      "version": "FSD (Supervised) v13.2.1",
+      "titel": "FSD v13 wird breit an Fahrzeuge mit AI4 verteilt",
+      "kurz": "Mitte Dezember 2024 begann Tesla, FSD (Supervised) v13.2.1 breit an Kunden mit dem Fahrcomputer AI4 (HW4) zu verteilen. Eine erste, eingeschränkte Version v13.1 war bereits Ende November an wenige Fahrzeuge gegangen. Für Fahrzeuge mit dem älteren HW3 kündigte Tesla eine deutlich überarbeitete v12.6 an.",
+      "lang": "Electrek berichtete am 17. Dezember 2024, dass Tesla FSD (Supervised) v13 breit an Fahrzeuge mit HW4-Computern verteilt. Tesla hatte v13 zunächst für Oktober angekündigt, die Version verschob sich aber. In den letzten Stunden des Novembers ging v13.1 an eine begrenzte Zahl von Fahrzeugen, laut Electrek noch ohne einige der angekündigten Verbesserungen. Mit v13.2.1 begann dann die breite Verteilung an AI4-Kunden. Ashok Elluswamy, Leiter von Teslas Selbstfahr-Entwicklung, schrieb, v13.2.1 werde nun breit an AI4-Kunden verteilt und eine deutlich aktualisierte v12.6 für AI3-Kunden solle bis Jahresende kommen. Damit liefen die Softwarestände von AI4 und HW3 auseinander.",
+      "quellen": [
+        {
+          "label": "Electrek, 17.12.2024",
+          "url": "https://electrek.co/2024-12-17/tesla-finally-wide-releases-v13-self-driving-elon-says-your-mind-will-be-blown-again/"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-vergleich-hw3-ai4-2024",
+      "datum": "2024-12",
+      "datum_genau": "2024-12-17",
+      "typ": "vergleich",
+      "version": "HW3 vs. AI4 (HW4)",
+      "titel": "Vergleich: HW3 mit v12.6 gegen AI4 mit v13",
+      "kurz": "Mit v13 bekamen Fahrzeuge mit AI4 (HW4) die neue Version, während Fahrzeuge mit dem älteren HW3 auf v12.6 blieben. Die neuronalen Netze von v13 sind deutlich größer. Eine Analyse kam zu dem Ergebnis, dass der Teil für die Fahrentscheidung von 2,3 GB in v12 auf 7,5 GB in v13 wuchs, was HW3 nicht mehr bewältigt.",
+      "lang": "Alt: Fahrzeuge mit HW3 erhielten nach Angaben von Ashok Elluswamy eine deutlich aktualisierte v12.6. Neu: Fahrzeuge mit AI4, auch HW4 genannt, erhielten v13 mit größeren neuronalen Netzen. Not a Tesla App berichtete im April 2025 unter Berufung auf eine Analyse des Tesla-Hackers greentheonly, dass der Teil des Netzes, der die Fahrentscheidungen trifft, von 2,3 GB in v12 auf 7,5 GB in v13 gewachsen sei, und nannte das als einen Hauptgrund, warum HW3 v13 nicht ausführen kann. Tesla hatte laut dem Bericht zugesagt, HW3-Computer bei Kunden zu ersetzen, die FSD gekauft haben, falls HW3 nicht mehr aktualisiert werden kann. Für Käufer ist die Hardware deshalb wichtig: In der Schweiz dürfen laut NZZ vom 23. Dezember 2026 vorerst nur Fahrzeuge mit HW4 TAD nutzen.",
+      "quellen": [
+        {
+          "label": "Electrek, 17.12.2024",
+          "url": "https://electrek.co/2024-12-17/tesla-finally-wide-releases-v13-self-driving-elon-says-your-mind-will-be-blown-again/"
+        },
+        {
+          "label": "Not a Tesla App, 18.04.2025",
+          "url": "https://www.notateslaapp.com/news/2655/teslas-fsd-v13-pushes-hw4-hardware-capabilities-end-of-line-for-hw3/"
+        },
+        {
+          "label": "NZZ, 23.12.2026",
+          "url": "https://www.nzz.ch/mobilitaet/tesla-bekommt-vor-weihnachten-gruenes-licht-fuers-teilautonome-fahren-in-deutschland-und-der-schweiz-ld.10100469"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-robotaxi-austin-2025",
+      "datum": "2025-06",
+      "datum_genau": "2025-06-22",
+      "typ": "meilenstein",
+      "version": "Robotaxi",
+      "titel": "Start des Robotaxi-Dienstes in Austin",
+      "kurz": "Am 22. Juni 2025 begann Tesla, in Austin Fahrgäste mit Robotaxi-Model Y zu befördern. Eingeladene Kunden bestellten die Fahrten über die neue Robotaxi-App, eine Fahrt kostete pauschal 4,20 US-Dollar. Auf dem Beifahrersitz saß ein Tesla-Mitarbeiter als Sicherheitsbegleiter.",
+      "lang": "TechCrunch berichtete am 22. Juni 2025, dass Tesla in Austin begonnen hatte, Fahrten in fahrerlosen Model Y anzubieten. Tesla hatte in der Woche zuvor Einladungen an ausgewählte Kunden verschickt. Der Dienst sollte täglich von 6 Uhr bis Mitternacht fahren, bei schlechtem Wetter eingeschränkt. Ein Tesla-Mitarbeiter saß als Sicherheitsbegleiter auf dem vorderen Beifahrersitz. Die erste Flotte umfasste laut Elon Musk etwa zehn Model Y des Modelljahrs 2025 in einem eng begrenzten Gebiet im Süden von Austin. Der Start war damit noch kein Fahren ganz ohne Aufsicht, zeigte aber erstmals öffentlich, dass Teslas Kamera- und KI-Ansatz Fahrgäste im Alltag befördern kann.",
+      "quellen": [
+        {
+          "label": "TechCrunch, 22.06.2025 (Archiv)",
+          "url": "https://web.archive.org/web/20261215000842/https://techcrunch.com/2025/06/22/tesla-launches-robotaxi-rides-in-austin-with-big-promises-and-unanswered-questions/"
+        },
+        {
+          "label": "Elon Musk auf X, 22.06.2025",
+          "url": "https://x.com/elonmusk/status/1936834688188129503"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "https://x.com/elonmusk/status/1936834688188129503",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-video-auslieferung-2025",
+      "datum": "2025-06",
+      "datum_genau": "2025-06-28",
+      "typ": "video",
+      "version": "FSD",
+      "titel": "Video: Ein Tesla fährt selbst vom Werk zum neuen Besitzer",
+      "kurz": "Am 28. Juni 2025 zeigte Tesla ein Video, in dem ein neues Auto selbst von der Gigafactory Texas zum etwa 30 Minuten entfernten Zuhause seines neuen Besitzers fuhr. Die Strecke führte über Parkplätze, Autobahnen und durch die Stadt.",
+      "lang": "Tesla überschrieb das Video mit: World's first autonomous delivery of a car. Das Auto sei selbst von der Gigafactory Texas zum rund 30 Minuten entfernten Zuhause des neuen Besitzers gefahren und habe dabei Parkplätze, Autobahnen und die Stadt durchquert. Das Video dauert etwa 3 Minuten und 26 Sekunden und zeigt unter anderem die Ankunft beim neuen Besitzer. Für Interessenten ist es ein anschauliches Beispiel dafür, dass ein Tesla eine ganze Strecke vom Start bis zum Ziel ohne Fahrer zurücklegen kann. Es handelt sich um eine von Tesla selbst gezeigte Fahrt.",
+      "quellen": [
+        {
+          "label": "Tesla auf X, 28.06.2025 (Video, ca. 3:26 Min.)",
+          "url": "https://x.com/Tesla/status/1938816477127418224"
+        }
+      ],
+      "video_url": "https://x.com/Tesla/status/1938816477127418224",
+      "x_post_url": "https://x.com/Tesla/status/1938816477127418224",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-v14-2025",
+      "datum": "2025-10",
+      "datum_genau": "2025-10-07",
+      "typ": "meilenstein",
+      "version": "FSD (Supervised) v14.1",
+      "titel": "FSD v14 startet mit neuen Ankunftsoptionen",
+      "kurz": "Anfang Oktober 2025 begann Tesla mit der Verteilung von FSD (Supervised) v14.1. Neu waren unter anderem Ankunftsoptionen, mit denen man festlegt, wo das Auto am Ziel parken oder halten soll. Außerdem sollte das System Einsatzfahrzeugen Platz machen und Navigation direkt im neuronalen Netz verarbeiten.",
+      "lang": "TeslaNorth veröffentlichte am 7. Oktober 2025 die Release Notes zu Software 2025.32.8.5 mit FSD (Supervised) v14.1. Die Verteilung begann zunächst bei Early-Access-Testern und ausgewählten Kunden. Elon Musk schrieb, die breite Verteilung von v14.1 habe begonnen und v14.2 und v14.3 sollten im Abstand von einigen Wochen folgen, abhängig von Sicherheitstests. Zu den Neuerungen gehörten Ankunftsoptionen wie Parkplatz, Straße, Einfahrt, Parkhaus oder Bordstein, das Anhalten oder Ausweichen für Einsatzfahrzeuge sowie Navigation und Routenführung im kamerabasierten neuronalen Netz, um auf gesperrte Straßen und Umleitungen zu reagieren. Verbessert wurden außerdem der Umgang mit Toren, Hindernissen auf der Straße, ungeschützten Abbiegungen, Spurwechseln und Schulbussen.",
+      "quellen": [
+        {
+          "label": "TeslaNorth, 07.10.2025 (Archiv)",
+          "url": "https://web.archive.org/web/20260810134717/https://teslanorth.com/2025/10/07/tesla-software-update-2025-32-8-5-release-notes-fsd-14-is-here/"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-vergleich-robotaxi-aufsicht-2026",
+      "datum": "2026-01",
+      "datum_genau": "2026-01-22",
+      "typ": "vergleich",
+      "version": "Robotaxi",
+      "titel": "Vergleich: Robotaxi mit Sicherheitsbegleiter gegen Fahrt ohne Aufsicht",
+      "kurz": "Beim Start im Juni 2025 saß in den Robotaxis in Austin ein Tesla-Mitarbeiter als Sicherheitsbegleiter auf dem Beifahrersitz. Am 22. Januar 2026 bot Tesla dort Fahrten ohne Sicherheitsfahrer an Bord an. Zunächst waren nur einige Fahrzeuge ohne Aufsicht unterwegs, ihr Anteil sollte mit der Zeit steigen.",
+      "lang": "Alt: Beim Start am 22. Juni 2025 fuhr in den Robotaxis in Austin ein Tesla-Mitarbeiter als Sicherheitsbegleiter auf dem vorderen Beifahrersitz mit. Neu: Am 22. Januar 2026 schrieb Elon Musk, Tesla habe mit Robotaxi-Fahrten in Austin ohne Sicherheitsbegleiter im Auto begonnen. TechCrunch berichtete, dass im Dezember 2025 bereits Tests ohne Sicherheitsfahrer stattgefunden hatten. Laut Ashok Elluswamy startete Tesla mit einigen Fahrzeugen ohne Aufsicht, gemischt mit der übrigen Flotte mit Sicherheitsbegleitern, und der Anteil sollte mit der Zeit steigen. Laut TechCrunch folgte den fahrerlosen Fahrzeugen zudem ein Begleitfahrzeug. Der Robotaxi-Account schrieb am selben Tag, er sei ohne Sicherheitsbegleiter in Austin unterwegs.",
+      "quellen": [
+        {
+          "label": "TechCrunch, 22.01.2026 (Archiv)",
+          "url": "https://web.archive.org/web/20261223091701/https://techcrunch.com/2026/01/22/tesla-launches-robotaxi-rides-in-austin-with-no-human-safety-driver/"
+        },
+        {
+          "label": "TechCrunch, 22.06.2025 (Archiv)",
+          "url": "https://web.archive.org/web/20261215000842/https://techcrunch.com/2025/06/22/tesla-launches-robotaxi-rides-in-austin-with-big-promises-and-unanswered-questions/"
+        },
+        {
+          "label": "Robotaxi auf X, 22.01.2026",
+          "url": "https://x.com/robotaxi/status/2014400312128471418"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "https://x.com/robotaxi/status/2014400312128471418",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-niederlande-2026",
+      "datum": "2026-04",
+      "datum_genau": "2026-04-10",
+      "typ": "meilenstein",
+      "version": "FSD (Supervised)",
+      "titel": "Niederlande: erste europäische Typgenehmigung",
+      "kurz": "Am 10. April 2026 erteilte die niederländische Typgenehmigungsbehörde RDW eine Typgenehmigung für FSD (Supervised), zunächst gültig in den Niederlanden. Die RDW hatte das System nach eigener Aussage mehr als anderthalb Jahre auf der Teststrecke und im Straßenverkehr geprüft. Andere EU-Länder konnten diese Genehmigung später für ihr Gebiet anerkennen.",
+      "lang": "Die RDW schrieb am 10. April 2026, sie habe eine Typgenehmigung für Teslas Fahrassistenzsystem FSD Supervised erteilt. Das System sei mehr als eineinhalb Jahre auf der Teststrecke und auf öffentlichen Straßen untersucht und getestet worden. Die RDW betonte, ein Fahrzeug mit FSD Supervised sei nicht selbstfahrend: Es handelt sich um ein vom Fahrer kontrolliertes Assistenzsystem, der Fahrer bleibt verantwortlich und muss immer die Kontrolle behalten. Mit der Genehmigung durfte das System in den Niederlanden genutzt werden, eine spätere Zulassung in allen EU-Mitgliedstaaten war möglich. Tesla Europe kündigte am selben Tag an, dass die Verteilung in den Niederlanden bald beginne. Auf dieser Genehmigung bauen die späteren Anerkennungen in weiteren europäischen Ländern auf.",
+      "quellen": [
+        {
+          "label": "RDW, 10.04.2026",
+          "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-tesla-with-provisional-validity-in-the-netherlands"
+        },
+        {
+          "label": "Tesla Europe auf X, 10.04.2026",
+          "url": "https://x.com/teslaeurope/status/2042709396111724639"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "https://x.com/teslaeurope/status/2042709396111724639",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-video-robotaxi-langfahrt-2026",
+      "datum": "2026-11",
+      "datum_genau": "2026-11-10",
+      "typ": "video",
+      "version": "Robotaxi",
+      "titel": "Video: Lange Robotaxi-Fahrt aus dem Innenraum",
+      "kurz": "Am 10. November 2026 veröffentlichte der Robotaxi-Account von Tesla ein knapp 29 Minuten langes Video mit dem Titel Lofi beats to self-drive to. Es zeigt eine lange Fahrt aus dem Innenraum eines Robotaxis, mit Blick durch die Frontscheibe und auf die leeren Vordersitze.",
+      "lang": "Das Video dauert etwa 28 Minuten und 46 Sekunden. Zu sehen ist die Fahrt aus dem Innenraum, die vorderen Sitze sind leer, dazu läuft ruhige Musik. Für Interessenten ist die Länge interessant, weil sie eine längere Fahrt am Stück zeigt und nicht nur kurze Ausschnitte. Wie bei allen Videos von Tesla und Robotaxi handelt es sich um eine vom Unternehmen selbst ausgewählte Aufnahme.",
+      "quellen": [
+        {
+          "label": "Robotaxi auf X, 10.11.2026 (Video, ca. 28:46 Min.)",
+          "url": "https://x.com/robotaxi/status/2120268861669007562"
+        }
+      ],
+      "video_url": "https://x.com/robotaxi/status/2120268861669007562",
+      "x_post_url": "https://x.com/robotaxi/status/2120268861669007562",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-cybercab-dallas-2026",
+      "datum": "2026-11",
+      "datum_genau": "2026-11-19",
+      "typ": "meilenstein",
+      "version": "Cybercab",
+      "titel": "Cybercab kommt in Dallas an",
+      "kurz": "Am 19. November 2026 meldete der Robotaxi-Account, dass das Cybercab in Dallas angekommen ist. Der Robotaxi-Dienst selbst fuhr in Dallas und Houston bereits seit April 2026. Das Cybercab ist Teslas Fahrzeug ohne Lenkrad, das für den Robotaxi-Dienst gebaut wird.",
+      "lang": "Am 18. April 2026 hatte der Robotaxi-Account geschrieben, dass der Robotaxi-Dienst in Dallas und Houston startet. Am 19. November 2026 folgte der Beitrag: Howdy Dallas, Cybercab has arrived in your city. Damit kam Teslas speziell für den Robotaxi-Einsatz gebautes Fahrzeug ohne Lenkrad in einer weiteren Stadt zum Einsatz. Für Interessenten zeigt der Eintrag, wie Tesla den Dienst 2026 Schritt für Schritt auf weitere Städte und Fahrzeuge ausweitete.",
+      "quellen": [
+        {
+          "label": "Robotaxi auf X, 19.11.2026",
+          "url": "https://x.com/robotaxi/status/2123458263522107564"
+        },
+        {
+          "label": "Robotaxi auf X, 18.04.2026",
+          "url": "https://x.com/robotaxi/status/2045564609504116771"
+        }
+      ],
+      "video_url": "https://x.com/robotaxi/status/2123458263522107564",
+      "x_post_url": "https://x.com/robotaxi/status/2123458263522107564",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-italien-2026",
+      "datum": "2026-11",
+      "datum_genau": "2026-11-19",
+      "typ": "meilenstein",
+      "version": "TAD",
+      "titel": "Italien erkennt Tesla Assisted Driving an",
+      "kurz": "Am 19. November 2026 erkannte die italienische Motorizzazione nach technischer Prüfung die niederländische vorläufige Typgenehmigung für Tesla Assisted Driving an. Das Verkehrsministerium gab das am 20. November 2026 bekannt. Der Fahrer bleibt verantwortlich und muss jederzeit eingreifen können.",
+      "lang": "Laut ANSA und der Mitteilung des italienischen Verkehrsministeriums erkannte die Motorizzazione am 19. November 2026 die niederländische vorläufige Typgenehmigung an. Das Ministerium teilte dies am 20. November 2026 mit. Der Fahrer bleibt verantwortlich, muss die Hände am Lenkrad halten können und jederzeit eingreifen können. Eine EU-weite Entscheidung stand zu diesem Zeitpunkt noch aus. Laut Ministerium war Italien der zwölfte EU-Staat mit Freigabe. Tesla Europe schrieb am 20. November 2026, das System sei nun in Italien zugelassen und die Verteilung beginne bald.",
+      "quellen": [
+        {
+          "label": "ANSA, 20.11.2026",
+          "url": "https://www.ansa.it/canale_motori/notizie/new_tech/2026/11/20/salvini-da-mit-via-libera-a-omologazione-provvisoria-sistema-guida-assistita-tesla_2b53f01f-99ee-4405-9972-47b480389e46.html"
+        },
+        {
+          "label": "Tesla Europe auf X, 20.11.2026",
+          "url": "https://x.com/teslaeurope/status/2123723334542332026"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "https://x.com/teslaeurope/status/2123723334542332026",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-v15-2026",
+      "datum": "2026-11",
+      "datum_genau": "2026-11-21",
+      "typ": "meilenstein",
+      "version": "FSD v15",
+      "titel": "FSD v15 beginnt mit der Verteilung",
+      "kurz": "Am 21. November 2026 schrieb Tesla, dass FSD v15 mit der Verteilung beginnt und jeden Teil des End-to-End-Fahrnetzes verbessert. Tesla nannte eine 25-fach bessere Bewältigung sicherheitskritischer Fälle. Neu ist auch Tesla Reality View, eine Live-Ansicht, die zeigt, was FSD als Nächstes vorhat.",
+      "lang": "Tesla schrieb am 21. November 2026 auf X, FSD v15 beginne mit der Verteilung und verbessere jeden Teil des End-to-End-Fahrnetzes. Genannt wurden eine 25-fach bessere Bewältigung sicherheitskritischer Fälle, Tesla Reality View als Live-Visualisierung der Fahrt, mit der man sehen und steuern kann, was FSD plant, sowie eine Navigation für Anfang und Ende der Fahrt, die End-to-End aus den Routenvorlieben der Flotte lernt. Außerdem sollen Schilder, Tiere, Hindernisse, Schlaglöcher und stehendes Wasser besser erkannt werden, und die Geschwindigkeit in Schulzonen und bei schlechtem Wetter natürlicher gewählt werden. FSD kann nun vor Blitzern verlangsamen, und ein Fahrradträger-Modus erlaubt FSD mit Fahrradträgern oder ähnlichem Zubehör an der Anhängerkupplung. Die Angabe zur 25-fachen Verbesserung ist Teslas eigene Messung, eine Ausgangszahl nennt Tesla nicht.",
+      "quellen": [
+        {
+          "label": "Tesla auf X, 21.11.2026",
+          "url": "https://x.com/Tesla/status/2124222447855743019"
+        }
+      ],
+      "video_url": "https://x.com/Tesla/status/2124222447855743019",
+      "x_post_url": "https://x.com/Tesla/status/2124222447855743019",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-robotaxi-10-millionen-meilen-2026",
+      "datum": "2026-12",
+      "datum_genau": "2026-12-03",
+      "typ": "meilenstein",
+      "version": "Robotaxi",
+      "titel": "Über 1.000 Cybercabs in Texas und über 10 Millionen autonome Meilen",
+      "kurz": "Am 3. Dezember 2026 schrieb Tesla, dass in Texas über 1.000 Cybercabs unterwegs sind und die gesamte Robotaxi-Flotte über 10 Millionen autonome Meilen gefahren ist. Der Dienst war zu diesem Zeitpunkt in 8 Städten verfügbar. Bis zum 23. Dezember 2026 stieg der offizielle Zähler auf 17.492.799 Meilen.",
+      "lang": "Tesla schrieb am 3. Dezember 2026, es gebe nun über 1.000 Cybercabs in Texas und die gesamte Flotte habe über 10 Millionen autonome Meilen gefahren. Als Städte nannte Tesla Austin, Dallas, Houston, San Antonio, Fort Worth, Miami, Tampa und Orlando, als nächste Städte Las Vegas, Jacksonville und Phoenix. Der offizielle Robotaxi-Zähler auf Teslas Sicherheitsseite stand laut der Datendatei robotaxi-meilen.json am 23. Dezember 2026 bei 17.492.799 Meilen, das entspricht 28.151.931 Kilometern. Der offizielle Zähler für FSD (Supervised) stand am selben Tag bei 19.313.667.797 Meilen, das entspricht 31.082.335.387 Kilometern, ohne China. Beide Zähler werden auf der Startseite laufend angezeigt.",
+      "quellen": [
+        {
+          "label": "Tesla auf X, 03.12.2026",
+          "url": "https://x.com/Tesla/status/2128604219531989330"
+        },
+        {
+          "label": "Tesla Robotaxi Safety Report (Archiv, 24.12.2026)",
+          "url": "https://web.archive.org/web/20261224065628/https://www.tesla.com/robotaxi/safety"
+        },
+        {
+          "label": "Tesla FSD (Supervised) Vehicle Safety Report (Archiv, 23.12.2026)",
+          "url": "https://web.archive.org/web/20261223140745/https://www.tesla.com/fsd/safety"
+        }
+      ],
+      "video_url": "https://x.com/Tesla/status/2128604219531989330",
+      "x_post_url": "https://x.com/Tesla/status/2128604219531989330",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-video-europa-winter-2026",
+      "datum": "2026-12",
+      "datum_genau": "2026-12-10",
+      "typ": "video",
+      "version": "FSD (Supervised)",
+      "titel": "Video: FSD Supervised in Europa bei Schnee und Nebel",
+      "kurz": "Am 10. Dezember 2026 veröffentlichte Tesla Europe ein knapp vier Minuten langes Video mit dem Titel Things we've seen while waiting for regulatory approval. Es zeigt Fahrten mit FSD Supervised in Europa, darunter verschneite Straßen, ein Einsatzfahrzeug und Nebel mit Fußgängern.",
+      "lang": "Das Video dauert etwa 3 Minuten und 59 Sekunden. Eingeblendet sind Szenen wie das Folgen eines Einsatzfahrzeugs und das Abbremsen vor Fußgängern im Nebel, außerdem sind verschneite Straßen und winterliche Landstraßen zu sehen. Tesla Europe veröffentlichte es, während die Freigaben in weiteren europäischen Ländern noch ausstanden. Für Interessenten in Europa ist es ein Eindruck davon, wie das System mit winterlichen Bedingungen und typischen europäischen Verkehrssituationen umgeht.",
+      "quellen": [
+        {
+          "label": "Tesla Europe auf X, 10.12.2026 (Video, ca. 3:59 Min.)",
+          "url": "https://x.com/teslaeurope/status/2131131404226593175"
+        }
+      ],
+      "video_url": "https://x.com/teslaeurope/status/2131131404226593175",
+      "x_post_url": "https://x.com/teslaeurope/status/2131131404226593175",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-schweiz-2026",
+      "datum": "2026-12",
+      "datum_genau": "2026-12-21",
+      "typ": "meilenstein",
+      "version": "TAD",
+      "titel": "Schweiz: ASTRA bewilligt Tesla Assisted Driving",
+      "kurz": "Am 21. Dezember 2026 wurde bekannt, dass das Bundesamt für Strassen das Gesuch für Tesla Assisted Driving in der Schweiz bewilligt hat. Die Person am Steuer bleibt verantwortlich und muss das System dauerhaft aktiv überwachen. Laut SRF sollte die Freischaltung in Kürze per Software-Update erfolgen, für 99 Franken im Monat.",
+      "lang": "SRF berichtete am 21. Dezember 2026, dass Tesla die behördliche Bewilligung erhalten hat, Tesla Assisted Driving in der Schweiz auf die Straße zu bringen. ASTRA-Mediensprecher Thomas Rohrbach bestätigte die Genehmigung des Gesuchs auf Anfrage der Nachrichtenagentur SDA. Das System soll in Kürze freigeschaltet werden, die Nutzung kostet 99 Franken im Monat. Tesla stellte klar, dass das System eine permanente und aktive Überwachung durch den Fahrer erfordert und ein vollautonomer Betrieb nicht zulässig ist. Laut NZZ dürfen in der Schweiz vorerst nur Fahrzeuge mit HW4 das System nutzen. Da die Schweiz kein EU-Mitglied ist, hatte Tesla ein eigenes Gesuch beim ASTRA gestellt.",
+      "quellen": [
+        {
+          "label": "SRF, 21.12.2026",
+          "url": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz"
+        },
+        {
+          "label": "NZZ, 23.12.2026",
+          "url": "https://www.nzz.ch/mobilitaet/tesla-bekommt-vor-weihnachten-gruenes-licht-fuers-teilautonome-fahren-in-deutschland-und-der-schweiz-ld.10100469"
+        }
+      ],
+      "video_url": "",
+      "x_post_url": "",
+      "status": "geprueft"
+    },
+    {
+      "id": "fsd-deutschland-2026",
+      "datum": "2026-12",
+      "datum_genau": "2026-12-22",
+      "typ": "meilenstein",
+      "version": "TAD",
+      "titel": "Deutschland genehmigt Tesla Assisted Driving, Verteilung startet",
+      "kurz": "Seit dem 22. Dezember 2026 ist Tesla Assisted Driving in Deutschland genehmigt. Das Bundesverkehrsministerium erkennt die niederländische Typgenehmigung für Deutschland an. Tesla Europe schrieb am selben Tag, die Verteilung beginne jetzt.",
+      "lang": "Das Bundesministerium für Verkehr schrieb in einem Update vom 22. Dezember 2026 zu seiner Pressemitteilung 118/2026, dass Tesla Assisted Driving (TAD) seit diesem Tag in Deutschland genehmigt ist. Grundlage ist die Typgenehmigung der niederländischen Behörde nach Artikel 39 Absatz 4 der Verordnung (EU) 2018/858, die Deutschland nach Artikel 39 Absatz 5 anerkennt. Bereits am 15. Dezember 2026 hatten die EU-Mitgliedstaaten im Technischen Ausschuss für Kraftfahrzeuge über die EU-weite Anerkennung abgestimmt, Deutschland stimmte zu. Im Verfahren hatte Tesla mehrere Änderungen vorgenommen: Der einstellbare Speed Offset wurde auf höchstens zehn Prozent begrenzt, und das System wurde von FSD (Supervised) in Tesla Assisted Driving umbenannt. Tesla Europe schrieb am 22. Dezember 2026: Rollout starts now. Laut NZZ bietet Tesla TAD in Deutschland im Monatsabo für 99 Euro an. Der Fahrer bleibt verantwortlich und muss das System überwachen.",
+      "quellen": [
+        {
+          "label": "BMV, Pressemitteilung 118/2026, Update 22.12.2026",
+          "url": "https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html"
+        },
+        {
+          "label": "Tesla Europe auf X, 22.12.2026",
+          "url": "https://x.com/teslaeurope/status/2135389932977836314"
+        },
+        {
+          "label": "NZZ, 23.12.2026",
+          "url": "https://www.nzz.ch/mobilitaet/tesla-bekommt-vor-weihnachten-gruenes-licht-fuers-teilautonome-fahren-in-deutschland-und-der-schweiz-ld.10100469"
+        }
+      ],
+      "video_url": "https://x.com/teslaeurope/status/2135389932977836314",
+      "x_post_url": "https://x.com/teslaeurope/status/2135389932977836314",
+      "status": "geprueft"
+    }
+  ]
+}
