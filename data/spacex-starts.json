@@ -1,0 +1,26 @@
+{
+  "note": "SpaceX Orbitalstarts. Pflege: GitHub Action update-search-index.yml zweimal taeglich, ohne KI. Nur Orbitalstarts, gleiche Zaehlweise fuer beide Jahre. Jahreswechsel automatisch nach UTC-Datum.",
+  "counting": "Nur Orbitalstarts von SpaceX, die gestartet sind. Suborbitale Starship-Testfluege und geplante Starts zaehlen nicht. Jahr in UTC.",
+  "source_name": "Launch Library 2 (The Space Devs)",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/",
+  "link_url": "https://www.spacex.com/launches/",
+  "fetched_at": "2026-12-27T15:28:13Z",
+  "year": 2026,
+  "ytd": 139,
+  "by_rocket": {
+    "Falcon 9": 133,
+    "Falcon Heavy": 3,
+    "Starship": 3
+  },
+  "previous_year": 2025,
+  "previous_year_total": 165,
+  "previous_by_rocket": {
+    "Falcon 9": 165
+  },
+  "progress_percent": 84.2,
+  "last_launch": {
+    "net": "2026-12-26T22:28:02Z",
+    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+    "rocket": "Falcon 9"
+  }
+}

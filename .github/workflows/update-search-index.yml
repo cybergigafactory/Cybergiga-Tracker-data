@@ -33,16 +33,20 @@ jobs:
           done
           exit 1
 
+      - name: SpaceX-Starts aktualisieren (ohne KI)
+        continue-on-error: true
+        run: python3 scripts/update_spacex_starts.py --write
+
       - name: Commit nur bei Änderung
         run: |
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add search-index.json
+          git add search-index.json data/spacex-starts.json
           if git diff --cached --quiet; then
             echo "Keine Änderung, kein Commit."
           else
-            git commit -m "Aktualisiere Suchindex $(date -u +%Y-%m-%dT%H:%MZ)"
+            git commit -m "Aktualisiere Suchindex und SpaceX-Starts $(date -u +%Y-%m-%dT%H:%MZ)"
             # Stabilitaet: bei abgelehntem Push (anderer Lauf war schneller) neu aufsetzen und bis zu 3 Mal versuchen
             for attempt in 1 2 3; do
               git push && break
