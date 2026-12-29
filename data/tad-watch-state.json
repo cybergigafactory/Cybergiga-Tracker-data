@@ -199,8 +199,8 @@
     }
   ],
   "world": {
-    "hash": "a4cfdaa930d736753b2087e891fcd7c0b50180858f3d73e445f6820ccc78454a",
-    "fetched_at": "2026-12-28T18:05:29Z",
+    "hash": "89047036af2f4ef50e0ee84ffb91453b835aa3dd5daa910515aa671634b06ee1",
+    "fetched_at": "2026-12-29T15:55:54Z",
     "last_verified": "December 28, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
@@ -310,6 +310,14 @@
         "origin": "fsdmap.strics.at"
       },
       {
+        "iso": "SA",
+        "name": "Saudi Arabia",
+        "status": "approved",
+        "date": "2026-12-28",
+        "source_url": "https://x.com/teslaeurope/status/2137624191172333568",
+        "origin": "fsdmap.strics.at"
+      },
+      {
         "iso": "US",
         "name": "United States",
         "status": "approved",
@@ -330,7 +338,7 @@
       "source": "slashrsm/weneedfsd_eu",
       "fetch_errors": 0,
       "quelle_kaputt_sent": false,
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-28"
     }
   }
 }
