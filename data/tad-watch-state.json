@@ -199,9 +199,9 @@
     }
   ],
   "world": {
-    "hash": "89047036af2f4ef50e0ee84ffb91453b835aa3dd5daa910515aa671634b06ee1",
-    "fetched_at": "2026-12-29T15:55:54Z",
-    "last_verified": "December 28, 2026",
+    "hash": "af862c730b2492f1e38dc3bbfa231ec69c3a901cf79cec3b68024cba5cf0945a",
+    "fetched_at": "2026-12-30T15:29:17Z",
+    "last_verified": "December 30, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
     "countries": [
@@ -286,6 +286,14 @@
         "origin": "fsdmap.strics.at"
       },
       {
+        "iso": "MY",
+        "name": "Malaysia",
+        "status": "approved",
+        "date": "2026-12-30",
+        "source_url": "https://x.com/Tesla_Malaysia/status/2138122914746478609",
+        "origin": "fsdmap.strics.at"
+      },
+      {
         "iso": "NO",
         "name": "Norway",
         "status": "non_eu",
@@ -315,6 +323,14 @@
         "status": "approved",
         "date": "2026-12-28",
         "source_url": "https://x.com/teslaeurope/status/2137624191172333568",
+        "origin": "fsdmap.strics.at"
+      },
+      {
+        "iso": "TH",
+        "name": "Thailand",
+        "status": "approved",
+        "date": "2026-12-30",
+        "source_url": "https://x.com/tesla_thailand/status/2138122907431923805",
         "origin": "fsdmap.strics.at"
       },
       {
