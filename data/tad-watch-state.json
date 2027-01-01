@@ -1,8 +1,8 @@
 {
-  "hash": "315d893ef2df42aeff57845d4825c4b301c18f935eec240be95003dcab127666",
-  "source_last_updated": "2026-12-22",
-  "fetched_at": "2026-12-23T15:07:07Z",
-  "last_heartbeat": "2026-12-18T14:18:12Z",
+  "hash": "e16e7bc4fa73836ee63fccf9edca54c6f42d0b38aa9eb5cb9cd94890b4539de6",
+  "source_last_updated": "2026-12-31",
+  "fetched_at": "2027-01-01T15:58:37Z",
+  "last_heartbeat": "2027-01-01T15:58:38Z",
   "fetch_errors": 0,
   "quelle_kaputt_sent": false,
   "eu_approved": false,
@@ -179,9 +179,9 @@
     {
       "iso": "SE",
       "name": "Schweden",
-      "status": "review",
-      "date": "2026-06-18",
-      "source_url": "https://electrek.co/2026/06/18/sweden-tesla-fsd-speeding-eu-vote/"
+      "status": "approved",
+      "date": "2026-12-28",
+      "source_url": "https://www.transportstyrelsen.se/sv/vagtrafik/fordon/teslas-forarassistanssystem-tad/"
     },
     {
       "iso": "SI",
@@ -200,7 +200,7 @@
   ],
   "world": {
     "hash": "af862c730b2492f1e38dc3bbfa231ec69c3a901cf79cec3b68024cba5cf0945a",
-    "fetched_at": "2026-12-31T15:38:56Z",
+    "fetched_at": "2027-01-01T15:58:38Z",
     "last_verified": "December 30, 2026",
     "fetch_errors": 0,
     "quelle_kaputt_sent": false,
