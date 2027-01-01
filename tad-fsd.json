@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "last_updated": "2026-12-23T10:45:50Z",
+  "last_updated": "2027-01-01T15:59:52Z",
   "title": "TAD/FSD",
   "countries": [
     {
@@ -1830,12 +1830,13 @@
       "name_de": "Schweden",
       "name_en": "Sweden",
       "region": "europe",
-      "status": "none",
-      "date": null,
-      "legal_de": null,
-      "legal_en": null,
-      "source_url": null,
-      "source_name": null
+      "status": "approved",
+      "date": "2026-12-28",
+      "legal_de": "Seit dem 28. Dezember 2026 ist Tesla Assisted Driving (TAD) in Schweden genehmigt. Die Transportstyrelsen erkennt die vorläufige niederländische Typgenehmigung an, ohne das EU-Typgenehmigungsverfahren abzuwarten. Der Fahrer bleibt jederzeit rechtlich verantwortlich.",
+      "legal_en": "Tesla Assisted Driving (TAD) has been approved in Sweden since 28 December 2026. Transportstyrelsen accepted the provisional Dutch type approval without waiting for the EU type-approval process. The driver remains legally responsible at all times.",
+      "source_url": "https://www.transportstyrelsen.se/sv/om-oss/det-har-ar-transportstyrelsen/forskning-och-innovation/automatiserade-vagtransporter/transportstyrelsens-syn-pa-avancerade-forarstodssystem-i-sverige/",
+      "source_name": "Transportstyrelsen, Stand 28.12.2026",
+      "date_precision": "day"
     },
     {
       "iso2": "CH",
