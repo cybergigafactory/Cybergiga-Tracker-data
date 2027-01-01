@@ -4,23 +4,17 @@
   "source_name": "Launch Library 2 (The Space Devs)",
   "source_url": "https://ll.thespacedevs.com/2.2.0/launch/",
   "link_url": "https://www.spacex.com/launches/",
-  "fetched_at": "2026-12-27T15:28:13Z",
-  "year": 2026,
-  "ytd": 139,
-  "by_rocket": {
+  "fetched_at": "2027-01-01T13:45:41Z",
+  "year": 2027,
+  "ytd": 0,
+  "by_rocket": {},
+  "previous_year": 2026,
+  "previous_year_total": 139,
+  "previous_by_rocket": {
     "Falcon 9": 133,
     "Falcon Heavy": 3,
     "Starship": 3
   },
-  "previous_year": 2025,
-  "previous_year_total": 165,
-  "previous_by_rocket": {
-    "Falcon 9": 165
-  },
-  "progress_percent": 84.2,
-  "last_launch": {
-    "net": "2026-12-26T22:28:02Z",
-    "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-    "rocket": "Falcon 9"
-  }
+  "progress_percent": 0.0,
+  "last_launch": null
 }
